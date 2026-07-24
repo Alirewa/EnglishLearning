@@ -159,6 +159,10 @@ function renderDetail(id) {
   );
 
   const noteArea = container.querySelector('#gr-note');
+  noteArea.addEventListener('input', () => {
+    personal.note = noteArea.value;
+    save();
+  });
   container.querySelector('#save-note').addEventListener('click', () => {
     personal.note = noteArea.value;
     save();

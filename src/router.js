@@ -4,7 +4,6 @@ import { render as grammar } from './views/grammar.js';
 import { render as quiz } from './views/quiz.js';
 import { render as translate } from './views/translate.js';
 import { render as planner } from './views/planner.js';
-import { render as stats } from './views/stats.js';
 import { render as ai } from './views/ai.js';
 import { render as discussion } from './views/discussion.js';
 import { render as settings } from './views/settings.js';
@@ -19,7 +18,6 @@ export const ROUTES = [
   { id: 'translate', icon: 'languages', render: translate },
   { id: 'ai', icon: 'sparkles', render: ai },
   { id: 'planner', icon: 'calendar', render: planner },
-  { id: 'stats', icon: 'chart', render: stats },
   { id: 'settings', icon: 'settings', render: settings }
 ];
 

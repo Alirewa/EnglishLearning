@@ -1,5 +1,5 @@
 import { getDB, save } from '../data/store.js';
-import { esc } from '../util.js';
+import { esc, bindDraft, clearDraft } from '../util.js';
 import { t } from '../i18n.js';
 import { icon } from '../icons.js';
 import { navigate } from '../router.js';
@@ -58,6 +58,7 @@ export function render(el) {
   });
 
   const input = container.querySelector('#chat-in');
+  bindDraft(input, 'ai.chatin');
   container.querySelector('#send').addEventListener('click', () => sendMsg(input.value));
   input.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' && !e.shiftKey) {
@@ -110,6 +111,7 @@ async function sendMsg(text) {
   save();
   const input = container.querySelector('#chat-in');
   if (input) input.value = '';
+  clearDraft('ai.chatin');
   drawLog();
 
   busy = true;

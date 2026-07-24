@@ -1,5 +1,5 @@
 import { getDB, save, uid, touchActivity } from '../data/store.js';
-import { toast, esc } from '../util.js';
+import { toast, esc, bindDraft, clearDraft } from '../util.js';
 import { t, num } from '../i18n.js';
 import { icon } from '../icons.js';
 import { speak } from '../services/tts.js';
@@ -69,6 +69,12 @@ function renderList() {
   const exI = container.querySelector('#w-ex');
   const tagI = container.querySelector('#w-tag');
 
+  // حفظ ورودی‌های ذخیره‌نشدهٔ فرم بین جابه‌جایی صفحات
+  bindDraft(enI, 'vocab.en');
+  bindDraft(faI, 'vocab.fa');
+  bindDraft(exI, 'vocab.ex');
+  bindDraft(tagI, 'vocab.tag');
+
   container.querySelector('#start-review').addEventListener('click', () => {
     mode = 'review';
     renderReview();
@@ -87,6 +93,7 @@ function renderList() {
       srs: newCardState()
     });
     save();
+    clearDraft('vocab.en', 'vocab.fa', 'vocab.ex', 'vocab.tag');
     toast(t('wordAdded'), 'ok');
     renderList();
   });
@@ -100,8 +107,10 @@ function renderList() {
     const res = await translate(en, 'en|fa');
     btn.disabled = false;
     btn.innerHTML = `${icon('globe', 18)} ${t('autoTranslate')}`;
-    if (res.ok) faI.value = res.text;
-    else toast(t('translateFailed'), 'err');
+    if (res.ok) {
+      faI.value = res.text;
+      faI.dispatchEvent(new Event('input'));
+    } else toast(t('translateFailed'), 'err');
   });
 
   container.querySelector('#w-dict').addEventListener('click', async () => {

@@ -1,5 +1,5 @@
 import { touchActivity } from '../data/store.js';
-import { toast, esc } from '../util.js';
+import { toast, esc, bindDraft } from '../util.js';
 import { t, num } from '../i18n.js';
 import { icon } from '../icons.js';
 import { speak } from '../services/tts.js';
@@ -197,7 +197,9 @@ function renderPractice() {
   );
 
   const answer = container.querySelector('#dc-answer');
+  bindDraft(answer, `dc.${topic.id}.${qIndex}`);
   answer.addEventListener('input', () => reflectUsage(prompt));
+  reflectUsage(prompt);
   answer.focus();
 
   container.querySelector('#dc-check').addEventListener('click', () => check(prompt));

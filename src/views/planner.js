@@ -1,5 +1,5 @@
 import { getDB, save, uid, todayKey, touchActivity } from '../data/store.js';
-import { toast, esc } from '../util.js';
+import { toast, esc, bindDraft, clearDraft } from '../util.js';
 import { t, num, WEEKDAYS, weekdayLabel } from '../i18n.js';
 import { icon } from '../icons.js';
 import { refreshStreakChip } from '../app.js';
@@ -56,11 +56,14 @@ function draw() {
     </div>`;
 
   const taskIn = container.querySelector('#task-in');
+  bindDraft(taskIn, 'planner.task');
+  bindDraft(container.querySelector('#cls-note'), 'planner.clsnote');
   container.querySelector('#task-add').addEventListener('click', () => {
     const v = taskIn.value.trim();
     if (!v) return;
     db.planner.dailyTasks.push({ id: uid(), label: v });
     taskIn.value = '';
+    clearDraft('planner.task');
     save();
     drawTasks();
   });
@@ -121,6 +124,7 @@ function draw() {
     db.classes.push({ id: uid(), weekday, time, note });
     save();
     container.querySelector('#cls-note').value = '';
+    clearDraft('planner.clsnote');
     toast(t('classAdded'), 'ok');
     drawClasses();
   });
@@ -231,6 +235,15 @@ function renderClassNotes() {
   dateInput.addEventListener('change', () => {
     selectedDate = dateInput.value || today;
     textInput.value = notes[selectedDate] || '';
+  });
+
+  // ذخیرهٔ خودکار حین تایپ تا یادداشت جلسه هرگز از دست نرود
+  textInput.addEventListener('input', () => {
+    const d = dateInput.value || today;
+    const txt = textInput.value;
+    if (txt.trim()) notes[d] = txt;
+    else delete notes[d];
+    save();
   });
 
   container.querySelector('#sn-new').addEventListener('click', () => {

@@ -1,5 +1,5 @@
 import { getDB, save, uid } from '../data/store.js';
-import { toast, esc } from '../util.js';
+import { toast, esc, bindDraft } from '../util.js';
 import { t } from '../i18n.js';
 import { icon } from '../icons.js';
 import { speak } from '../services/tts.js';
@@ -42,6 +42,7 @@ function draw() {
 
   const inI = container.querySelector('#t-in');
   const outEl = container.querySelector('#t-out');
+  bindDraft(inI, 'translate.in');
   let lastEn = '';
   let lastFa = '';
 
