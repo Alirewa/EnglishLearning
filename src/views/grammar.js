@@ -1,6 +1,6 @@
 import { getDB, save } from '../data/store.js';
 import { toast, esc } from '../util.js';
-import { t, num } from '../i18n.js';
+import { t } from '../i18n.js';
 import { icon } from '../icons.js';
 import { speak } from '../services/tts.js';
 
@@ -11,7 +11,7 @@ let openId = null;
 async function loadTopics() {
   if (topics.length) return topics;
   try {
-    const res = await fetch('data/grammar-topics.json');
+    const res = await fetch('data/grammar-content.json');
     topics = await res.json();
   } catch (e) {
     topics = [];
@@ -26,42 +26,32 @@ export async function render(el) {
   renderList();
 }
 
-function getEntry(id) {
-  const db = getDB();
-  let entry = db.grammar.find((g) => g.id === id);
-  if (!entry) {
-    const tp = topics.find((x) => x.id === id);
-    entry = { id, topic: tp ? tp.topic : id, fa: tp ? tp.fa : '', notes: '', examples: [], exercises: [] };
-    db.grammar.push(entry);
-  }
-  return entry;
+function levelClass(l) {
+  return (l || 'Basic').toLowerCase();
+}
+function levelLabel(l) {
+  const key = 'level' + (l || 'Basic');
+  return t(key);
 }
 
 function renderList() {
-  const db = getDB();
   container.innerHTML = `
     <div class="section-head">
       <h2>${t('grammarTopics')}</h2>
       <span class="muted">${t('clickToAddContent')}</span>
     </div>
-    <div class="grid cols-2" id="topic-grid"></div>`;
+    <div class="gr-grid" id="gr-grid"></div>`;
 
-  const grid = container.querySelector('#topic-grid');
+  const grid = container.querySelector('#gr-grid');
   grid.innerHTML = topics
-    .map((tp) => {
-      const e = db.grammar.find((g) => g.id === tp.id);
-      const count = e ? (e.notes ? 1 : 0) + (e.examples?.length || 0) + (e.exercises?.length || 0) : 0;
-      return `
-        <div class="card" style="cursor:pointer" data-id="${tp.id}">
-          <h3 style="margin-bottom:6px" class="ltr">${esc(tp.topic)}</h3>
-          <div class="muted">${esc(tp.fa || '')}</div>
-          <div class="mt">
-            <span class="tag">${
-              count ? t('contentCount', { n: num(count) }) : t('emptyClickToAdd')
-            }</span>
-          </div>
-        </div>`;
-    })
+    .map(
+      (tp) => `
+      <div class="gr-card" data-id="${tp.id}">
+        <div class="gr-en">${esc(tp.en)}</div>
+        <div class="gr-fa">${esc(tp.fa || '')}</div>
+        <span class="level-badge ${levelClass(tp.level)}">${levelLabel(tp.level)}</span>
+      </div>`
+    )
     .join('');
 
   grid.querySelectorAll('[data-id]').forEach((c) =>
@@ -72,130 +62,106 @@ function renderList() {
   );
 }
 
+function noteMeta(type) {
+  if (type === 'warn') return { cls: 'warn', ico: 'x', label: t('noteWarn') };
+  if (type === 'tip') return { cls: 'tip', ico: 'check', label: t('noteTip') };
+  return { cls: 'key', ico: 'sparkles', label: t('noteKey') };
+}
+
 function renderDetail(id) {
-  const entry = getEntry(id);
+  const tp = topics.find((x) => x.id === id);
+  if (!tp) return renderList();
+
+  const db = getDB();
+  let personal = db.grammar.find((g) => g.id === id);
+  if (!personal) {
+    personal = { id, note: '' };
+    db.grammar.push(personal);
+  }
+
   container.innerHTML = `
-    <div class="section-head">
-      <h2 class="ltr">${esc(entry.topic)} <span class="muted">${esc(entry.fa || '')}</span></h2>
-      <button class="btn ghost" id="back">${icon('arrowLeft', 16)} ${t('back')}</button>
-    </div>
+    <div class="gr-detail">
+      <button class="btn ghost" id="back" style="margin-bottom:14px">${icon('arrowLeft', 16)} ${t('back')}</button>
 
-    <div class="card">
-      <h3>${t('explanationRule')}</h3>
-      <textarea id="g-notes" placeholder="${t('writeRulePlaceholder')}">${esc(entry.notes || '')}</textarea>
-      <div class="btn-row mt"><button class="btn primary sm" id="save-notes">${t('saveExplanation')}</button></div>
-    </div>
-
-    <div class="card mt">
-      <h3>${t('examples')}</h3>
-      <div class="row">
-        <input type="text" id="ex-in" class="ltr" placeholder="${t('exampleInputPlaceholder')}" />
-        <button class="btn primary" id="ex-add" style="flex:none">${t('addExample')}</button>
+      <div class="gr-hero">
+        <div>
+          <div class="gr-title-en">${esc(tp.en)}</div>
+          <div class="gr-title-fa">${esc(tp.fa || '')}</div>
+        </div>
+        <span class="level-badge ${levelClass(tp.level)}">${levelLabel(tp.level)}</span>
       </div>
-      <div class="list mt" id="ex-list"></div>
-    </div>
 
-    <div class="card mt">
-      <h3>${t('exercises')}</h3>
-      <div class="field"><input type="text" id="q-in" placeholder="${t('questionPlaceholder')}" /></div>
-      <div class="row">
-        <input type="text" id="a-in" class="ltr" placeholder="${t('correctAnswerPlaceholder')}" />
-        <button class="btn primary" id="q-add" style="flex:none">${t('addExercise')}</button>
+      <div class="gr-block">
+        <div class="gr-h">${icon('book', 15)} ${t('gDefinition')}</div>
+        <div class="gr-def">
+          ${esc(tp.def.fa || '')}
+          ${tp.def.en ? `<div class="gr-def-en">${esc(tp.def.en)}</div>` : ''}
+        </div>
       </div>
-      <div class="list mt" id="q-list"></div>
+
+      <div class="gr-block">
+        <div class="gr-h">${icon('grammar', 15)} ${t('gFormula')}</div>
+        <div class="formula-box">
+          ${(tp.formula || []).map((f) => `<div class="f-line">${esc(f)}</div>`).join('')}
+        </div>
+      </div>
+
+      <div class="gr-block">
+        <div class="gr-h">${icon('sparkles', 15)} ${t('gKeyNotes')}</div>
+        ${(tp.notes || [])
+          .map((n) => {
+            const m = noteMeta(n.type);
+            return `<div class="callout ${m.cls}">
+              <span class="c-ico">${icon(m.ico, 18)}</span>
+              <div><span class="c-label">${m.label}</span>${esc(n.text)}</div>
+            </div>`;
+          })
+          .join('')}
+      </div>
+
+      <div class="gr-block">
+        <div class="gr-h">${icon('languages', 15)} ${t('gExamples')}</div>
+        <div id="ex-list">
+          ${(tp.examples || [])
+            .map(
+              (ex, i) => `
+            <div class="ex-row">
+              <div class="li-main">
+                <div class="ex-en">${esc(ex.en)}</div>
+                ${ex.fa ? `<div class="ex-fa">${esc(ex.fa)}</div>` : ''}
+              </div>
+              <button class="btn sm ghost icon-only" data-say="${i}">${icon('volume', 16)}</button>
+            </div>`
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div class="gr-block">
+        <div class="gr-h">${icon('check', 15)} ${t('gSummary')}</div>
+        <div class="gr-summary">${esc(tp.summary || '')}</div>
+      </div>
+
+      <div class="gr-block">
+        <div class="gr-h">${icon('grammar', 15)} ${t('gPersonalNote')}</div>
+        <textarea id="gr-note" placeholder="${t('gPersonalPlaceholder')}">${esc(personal.note || '')}</textarea>
+        <div class="btn-row mt"><button class="btn primary sm" id="save-note">${t('save')}</button></div>
+      </div>
     </div>`;
 
   container.querySelector('#back').addEventListener('click', () => {
     openId = null;
     renderList();
   });
-  container.querySelector('#save-notes').addEventListener('click', () => {
-    entry.notes = container.querySelector('#g-notes').value;
+
+  container.querySelectorAll('[data-say]').forEach((b) =>
+    b.addEventListener('click', () => speak(tp.examples[Number(b.dataset.say)].en))
+  );
+
+  const noteArea = container.querySelector('#gr-note');
+  container.querySelector('#save-note').addEventListener('click', () => {
+    personal.note = noteArea.value;
     save();
     toast(t('saved'), 'ok');
   });
-
-  const exIn = container.querySelector('#ex-in');
-  container.querySelector('#ex-add').addEventListener('click', () => {
-    const v = exIn.value.trim();
-    if (!v) return;
-    entry.examples.push(v);
-    exIn.value = '';
-    save();
-    drawExamples();
-  });
-
-  const qIn = container.querySelector('#q-in');
-  const aIn = container.querySelector('#a-in');
-  container.querySelector('#q-add').addEventListener('click', () => {
-    const q = qIn.value.trim();
-    if (!q) return;
-    entry.exercises.push({ q, a: aIn.value.trim() });
-    qIn.value = '';
-    aIn.value = '';
-    save();
-    drawExercises();
-  });
-
-  drawExamples();
-  drawExercises();
-
-  function drawExamples() {
-    const list = container.querySelector('#ex-list');
-    if (!entry.examples.length) {
-      list.innerHTML = `<div class="muted">${t('noExamplesYet')}</div>`;
-      return;
-    }
-    list.innerHTML = entry.examples
-      .map(
-        (ex, i) => `
-        <div class="list-item">
-          <div class="li-en" style="font-weight:400">${esc(ex)}</div>
-          <div class="li-actions">
-            <button class="btn sm ghost icon-only" data-say="${i}">${icon('volume', 16)}</button>
-            <button class="btn sm ghost icon-only" data-del="${i}">${icon('trash', 16)}</button>
-          </div>
-        </div>`
-      )
-      .join('');
-    list.querySelectorAll('[data-say]').forEach((b) =>
-      b.addEventListener('click', () => speak(entry.examples[b.dataset.say]))
-    );
-    list.querySelectorAll('[data-del]').forEach((b) =>
-      b.addEventListener('click', () => {
-        entry.examples.splice(Number(b.dataset.del), 1);
-        save();
-        drawExamples();
-      })
-    );
-  }
-
-  function drawExercises() {
-    const list = container.querySelector('#q-list');
-    if (!entry.exercises.length) {
-      list.innerHTML = `<div class="muted">${t('noExercisesYet')}</div>`;
-      return;
-    }
-    list.innerHTML = entry.exercises
-      .map(
-        (x, i) => `
-        <div class="list-item">
-          <div class="li-main">
-            <div>${esc(x.q)}</div>
-            <div class="li-fa ltr">${t('answerColon')}${esc(x.a || '—')}</div>
-          </div>
-          <div class="li-actions">
-            <button class="btn sm ghost icon-only" data-del="${i}">${icon('trash', 16)}</button>
-          </div>
-        </div>`
-      )
-      .join('');
-    list.querySelectorAll('[data-del]').forEach((b) =>
-      b.addEventListener('click', () => {
-        entry.exercises.splice(Number(b.dataset.del), 1);
-        save();
-        drawExercises();
-      })
-    );
-  }
 }

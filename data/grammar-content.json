@@ -1,0 +1,558 @@
+[
+  {
+    "id": "possessives",
+    "en": "Possessive Adjectives & Pronouns",
+    "fa": "صفات و ضمایر ملکی",
+    "level": "Basic",
+    "def": {
+      "en": "Possessive adjectives come before a noun to show ownership; possessive pronouns replace the noun to avoid repetition.",
+      "fa": "صفت ملکی قبل از اسم می‌آید و مالکیت را نشان می‌دهد. ضمیر ملکی جای اسم را می‌گیرد تا از تکرار جلوگیری شود."
+    },
+    "formula": [
+      "صفت ملکی:  my / your / his / her / its / our / their  +  Noun",
+      "ضمیر ملکی:  mine / yours / his / hers / ours / theirs",
+      "This is my book.  →  This book is mine."
+    ],
+    "notes": [
+      { "type": "key", "text": "ضمیر ملکی هرگز با اسم نمی‌آید. «mine book» کاملاً غلط است." },
+      { "type": "warn", "text": "its (صفت ملکی) با it's (مخفف it is) فرق دارد؛ its آپاستروف ندارد." },
+      { "type": "tip", "text": "ساختار «a friend of mine» طبیعی‌تر از «my friend» در بعضی جمله‌هاست." }
+    ],
+    "examples": [
+      { "en": "This is my book.", "fa": "این کتابِ من است." },
+      { "en": "This book is mine.", "fa": "این کتاب مال من است." },
+      { "en": "The responsibility is entirely yours.", "fa": "مسئولیت کاملاً با توست." },
+      { "en": "The bird was building its nest.", "fa": "پرنده داشت لانه‌اش را می‌ساخت." },
+      { "en": "Their methods were different from ours.", "fa": "روش‌های آن‌ها با روش‌های ما فرق داشت." }
+    ],
+    "summary": "صفت ملکی + اسم، ولی ضمیر ملکی تنها می‌آید و جای اسم را می‌گیرد. به تفاوت its و it's دقت کن."
+  },
+  {
+    "id": "countable-nouns",
+    "en": "Countable Nouns",
+    "fa": "اسامی قابل شمارش",
+    "level": "Basic",
+    "def": {
+      "en": "Countable nouns are things we can count as separate items. They have both singular and plural forms.",
+      "fa": "اسم‌های قابل شمارش را می‌توان به‌صورت واحدهای مجزا شمرد. هم شکل مفرد و هم جمع دارند."
+    },
+    "formula": [
+      "مفرد:  a / an + Noun",
+      "جمع باقاعده:  Noun + s / es",
+      "جمع بی‌قاعده:  man → men, child → children, person → people"
+    ],
+    "notes": [
+      { "type": "key", "text": "کمیت‌سنج‌های many, a few, few, several فقط با اسم قابل شمارش می‌آیند." },
+      { "type": "warn", "text": "اسم قابل شمارشِ مفرد بدون a/an یا the نمی‌آید: «I bought book» غلط است." },
+      { "type": "tip", "text": "اسم قابل شمارشِ جمع فعل جمع می‌گیرد: are, have, do." }
+    ],
+    "examples": [
+      { "en": "I have a car.", "fa": "من یک ماشین دارم." },
+      { "en": "She has three cars.", "fa": "او سه ماشین دارد." },
+      { "en": "There are several reasons for this.", "fa": "چند دلیل برای این وجود دارد." },
+      { "en": "I bought a book yesterday.", "fa": "دیروز یک کتاب خریدم." }
+    ],
+    "summary": "قابل شمارش‌ها مفرد و جمع دارند؛ مفردشان همیشه با a/an یا the می‌آید."
+  },
+  {
+    "id": "uncountable-nouns",
+    "en": "Uncountable Nouns",
+    "fa": "اسامی غیرقابل شمارش",
+    "level": "Basic",
+    "def": {
+      "en": "Uncountable nouns are things we cannot count separately (liquids, materials, abstract ideas). They have no plural form.",
+      "fa": "اسم‌های غیرقابل شمارش را نمی‌توان تک‌تک شمرد (مایعات، مواد، مفاهیم انتزاعی). شکل جمع ندارند."
+    },
+    "formula": [
+      "بدون a/an و بدون s:  water, information, advice, money",
+      "برای شمردن از واحد استفاده کن:  a glass of water, a piece of advice",
+      "کمیت‌سنج‌ها:  much / a little / little / a great deal of"
+    ],
+    "notes": [
+      { "type": "key", "text": "اسم غیرقابل شمارش همیشه فعل مفرد می‌گیرد: «The information is useful.»" },
+      { "type": "warn", "text": "«informations» یا «advices» غلط است؛ این کلمات جمع نمی‌شوند." },
+      { "type": "tip", "text": "بعضی کلمات هم قابل و هم غیرقابل‌اند: «a coffee» (یک فنجان) در برابر «coffee» (نوشیدنی)." }
+    ],
+    "examples": [
+      { "en": "I need some information.", "fa": "به کمی اطلاعات نیاز دارم." },
+      { "en": "She gave me good advice.", "fa": "او به من نصیحت خوبی کرد." },
+      { "en": "There isn't much water left.", "fa": "آب زیادی باقی نمانده." },
+      { "en": "Can I have a glass of water?", "fa": "می‌توانم یک لیوان آب داشته باشم؟" }
+    ],
+    "summary": "غیرقابل شمارش‌ها جمع و a/an نمی‌گیرند، فعل مفرد دارند و با واحد شمرده می‌شوند."
+  },
+  {
+    "id": "simple-present",
+    "en": "Simple Present",
+    "fa": "زمان حال ساده",
+    "level": "Basic",
+    "def": {
+      "en": "The simple present is used for facts, habits, routines and general truths.",
+      "fa": "حال ساده برای حقایق، عادت‌ها، کارهای روزمره و واقعیت‌های کلی به کار می‌رود."
+    },
+    "formula": [
+      "مثبت:  Subject + verb (+ s/es برای he/she/it)",
+      "منفی:  Subject + do/does + not + verb",
+      "سؤالی:  Do/Does + subject + verb ?"
+    ],
+    "notes": [
+      { "type": "key", "text": "برای he/she/it فعل s می‌گیرد: «She works»." },
+      { "type": "warn", "text": "در جمله‌ی منفی و سؤالی، s به does می‌رود نه به فعل اصلی: «She doesn't work» (نه doesn't works)." },
+      { "type": "tip", "text": "قیدهای زمان رایج: always, usually, often, every day, never." }
+    ],
+    "examples": [
+      { "en": "The sun rises in the east.", "fa": "خورشید از شرق طلوع می‌کند." },
+      { "en": "She works at a hospital.", "fa": "او در یک بیمارستان کار می‌کند." },
+      { "en": "They don't live here.", "fa": "آن‌ها اینجا زندگی نمی‌کنند." },
+      { "en": "Do you speak English?", "fa": "انگلیسی صحبت می‌کنی؟" }
+    ],
+    "summary": "برای عادت‌ها و حقایق. فقط سوم‌شخص مفرد s می‌گیرد و در منفی/سؤالی از do/does کمک می‌گیریم."
+  },
+  {
+    "id": "present-continuous",
+    "en": "Present Continuous",
+    "fa": "زمان حال استمراری",
+    "level": "Basic",
+    "def": {
+      "en": "The present continuous describes actions happening now or around the present time, and fixed future plans.",
+      "fa": "حال استمراری برای کاری که همین حالا یا این روزها در جریان است و برای برنامه‌های قطعی آینده به کار می‌رود."
+    },
+    "formula": [
+      "مثبت:  Subject + am/is/are + verb-ing",
+      "منفی:  Subject + am/is/are + not + verb-ing",
+      "سؤالی:  Am/Is/Are + subject + verb-ing ?"
+    ],
+    "notes": [
+      { "type": "key", "text": "همیشه به فعل to be (am/is/are) نیاز دارد: «I am reading»." },
+      { "type": "warn", "text": "افعال حالتی (know, like, want, believe) معمولاً استمراری نمی‌شوند." },
+      { "type": "tip", "text": "قیدهای رایج: now, right now, at the moment, currently." }
+    ],
+    "examples": [
+      { "en": "I am reading a book right now.", "fa": "همین حالا دارم کتاب می‌خوانم." },
+      { "en": "They are playing football.", "fa": "آن‌ها دارند فوتبال بازی می‌کنند." },
+      { "en": "She isn't listening to me.", "fa": "او به من گوش نمی‌دهد." },
+      { "en": "We are meeting them tomorrow.", "fa": "فردا آن‌ها را می‌بینیم (برنامهٔ قطعی)." }
+    ],
+    "summary": "am/is/are + فعلِ ing برای کارِ در جریان. افعال حالتی معمولاً ing نمی‌گیرند."
+  },
+  {
+    "id": "simple-past",
+    "en": "Simple Past",
+    "fa": "زمان گذشته ساده",
+    "level": "Basic",
+    "def": {
+      "en": "The simple past describes completed actions at a definite time in the past.",
+      "fa": "گذشتهٔ ساده برای کاری که در زمان مشخصی در گذشته کامل شده است به کار می‌رود."
+    },
+    "formula": [
+      "مثبت:  Subject + verb-ed (یا شکل دوم فعل بی‌قاعده)",
+      "منفی:  Subject + did not (didn't) + verb",
+      "سؤالی:  Did + subject + verb ?"
+    ],
+    "notes": [
+      { "type": "key", "text": "افعال بی‌قاعده شکل خاص دارند: go → went, see → saw, buy → bought." },
+      { "type": "warn", "text": "بعد از did فعل به شکل ساده می‌آید: «Did you go?» (نه did you went)." },
+      { "type": "tip", "text": "قیدهای زمان: yesterday, last week, in 2010, two days ago." }
+    ],
+    "examples": [
+      { "en": "I visited my grandmother last week.", "fa": "هفتهٔ پیش مادربزرگم را دیدم." },
+      { "en": "She went to Paris in 2019.", "fa": "او در ۲۰۱۹ به پاریس رفت." },
+      { "en": "They didn't finish the project.", "fa": "آن‌ها پروژه را تمام نکردند." },
+      { "en": "Did you call him?", "fa": "به او زنگ زدی؟" }
+    ],
+    "summary": "کارِ تمام‌شده در گذشته. در منفی/سؤالی از did کمک می‌گیریم و فعل ساده می‌شود."
+  },
+  {
+    "id": "past-continuous",
+    "en": "Past Continuous",
+    "fa": "زمان گذشته استمراری",
+    "level": "Intermediate",
+    "def": {
+      "en": "The past continuous describes an action in progress at a specific moment in the past, often interrupted by another action.",
+      "fa": "گذشتهٔ استمراری کاری را نشان می‌دهد که در لحظه‌ای خاص از گذشته در جریان بوده، اغلب کاری دیگر آن را قطع می‌کند."
+    },
+    "formula": [
+      "مثبت:  Subject + was/were + verb-ing",
+      "قطع‌شدن:  was/were + verb-ing + when + Past Simple",
+      "همزمانی:  while + Past Continuous, Past Continuous"
+    ],
+    "notes": [
+      { "type": "key", "text": "was برای I/he/she/it و were برای you/we/they." },
+      { "type": "tip", "text": "معمولاً با when (گذشتهٔ ساده) و while (گذشتهٔ استمراری) همراه است." },
+      { "type": "warn", "text": "کارِ کوتاه و ناگهانی گذشتهٔ ساده است، نه استمراری." }
+    ],
+    "examples": [
+      { "en": "I was sleeping when the phone rang.", "fa": "وقتی تلفن زنگ زد، خواب بودم." },
+      { "en": "They were watching TV at 9 p.m.", "fa": "ساعت ۹ شب داشتند تلویزیون تماشا می‌کردند." },
+      { "en": "While she was cooking, he was reading.", "fa": "در حالی که او آشپزی می‌کرد، او مطالعه می‌کرد." }
+    ],
+    "summary": "was/were + ing برای کارِ در جریانِ گذشته که اغلب با یک کارِ کوتاه (گذشتهٔ ساده) قطع می‌شود."
+  },
+  {
+    "id": "present-perfect",
+    "en": "Present Perfect",
+    "fa": "زمان حال کامل",
+    "level": "Intermediate",
+    "def": {
+      "en": "The present perfect links the past to the present: past actions with a present result, or experiences up to now.",
+      "fa": "حال کامل گذشته را به حال وصل می‌کند: کارِ گذشته با نتیجهٔ کنونی، یا تجربه‌ها تا همین حالا."
+    },
+    "formula": [
+      "مثبت:  Subject + have/has + past participle (شکل سوم فعل)",
+      "منفی:  Subject + have/has + not + past participle",
+      "سؤالی:  Have/Has + subject + past participle ?"
+    ],
+    "notes": [
+      { "type": "key", "text": "has برای he/she/it و have برای بقیه." },
+      { "type": "warn", "text": "با زمانِ گذشتهٔ مشخص (yesterday, in 2010) به کار نمی‌رود؛ آنجا گذشتهٔ ساده لازم است." },
+      { "type": "tip", "text": "کلمات نشانه: already, yet, just, ever, never, since, for." }
+    ],
+    "examples": [
+      { "en": "I have finished my homework.", "fa": "تکالیفم را تمام کرده‌ام." },
+      { "en": "She has lived here since 2015.", "fa": "او از ۲۰۱۵ اینجا زندگی کرده است." },
+      { "en": "Have you ever been to Japan?", "fa": "تا حالا به ژاپن رفته‌ای؟" },
+      { "en": "They haven't arrived yet.", "fa": "آن‌ها هنوز نرسیده‌اند." }
+    ],
+    "summary": "have/has + قسمت سوم فعل، برای پیوند گذشته و حال. با زمانِ گذشتهٔ مشخص نمی‌آید."
+  },
+  {
+    "id": "simple-future",
+    "en": "Simple Future",
+    "fa": "زمان آیندهٔ ساده",
+    "level": "Basic",
+    "def": {
+      "en": "The simple future expresses predictions, spontaneous decisions and promises (will), or planned intentions (going to).",
+      "fa": "آیندهٔ ساده برای پیش‌بینی، تصمیم لحظه‌ای و قول (will) یا نیت و برنامهٔ ازپیش‌تعیین‌شده (going to) به کار می‌رود."
+    },
+    "formula": [
+      "will:  Subject + will + verb",
+      "going to:  Subject + am/is/are + going to + verb",
+      "منفی:  won't / am not going to"
+    ],
+    "notes": [
+      { "type": "key", "text": "will برای تصمیم لحظه‌ای؛ going to برای برنامهٔ قبلی." },
+      { "type": "tip", "text": "برای پیش‌بینی با شواهد از going to استفاده کن: «It's going to rain.»" },
+      { "type": "warn", "text": "بعد از will فعل ساده می‌آید، نه with to: «will go» نه «will to go»." }
+    ],
+    "examples": [
+      { "en": "I will help you.", "fa": "کمکت می‌کنم." },
+      { "en": "It's going to rain.", "fa": "می‌خواهد باران بیاید." },
+      { "en": "She is going to study medicine.", "fa": "او قرار است پزشکی بخواند." },
+      { "en": "They won't come to the party.", "fa": "آن‌ها به مهمانی نمی‌آیند." }
+    ],
+    "summary": "will برای تصمیم/قولِ لحظه‌ای و going to برای برنامهٔ قبلی و پیش‌بینیِ باشواهد."
+  },
+  {
+    "id": "modal-verbs",
+    "en": "Modal Verbs",
+    "fa": "افعال کمکی وجهی",
+    "level": "Intermediate",
+    "def": {
+      "en": "Modal verbs (can, could, may, might, must, should, will, would) add meaning like ability, permission, obligation or possibility.",
+      "fa": "افعال وجهی (can, could, may, might, must, should…) معناهایی مثل توانایی، اجازه، اجبار یا احتمال را اضافه می‌کنند."
+    },
+    "formula": [
+      "Subject + modal + verb (شکل ساده، بدون to و بدون s)",
+      "منفی:  modal + not (can't, shouldn't, mustn't)",
+      "سؤالی:  Modal + subject + verb ?"
+    ],
+    "notes": [
+      { "type": "key", "text": "بعد از فعل وجهی همیشه فعل ساده می‌آید: «She can swim» (نه cans / to swim)." },
+      { "type": "warn", "text": "must not (ممنوعیت) با don't have to (عدم اجبار) کاملاً فرق دارند." },
+      { "type": "tip", "text": "شدت اجبار: must > should > could. احتمال: must > might > could." }
+    ],
+    "examples": [
+      { "en": "You should see a doctor.", "fa": "باید به پزشک مراجعه کنی." },
+      { "en": "She can speak three languages.", "fa": "او می‌تواند سه زبان صحبت کند." },
+      { "en": "You mustn't smoke here.", "fa": "اینجا نباید سیگار بکشی." },
+      { "en": "It might rain later.", "fa": "شاید بعداً باران بیاید." }
+    ],
+    "summary": "فعل وجهی + فعل ساده. به تفاوت mustn't (ممنوع) و don't have to (لازم نیست) دقت کن."
+  },
+  {
+    "id": "infinitives",
+    "en": "Infinitives",
+    "fa": "مصدرها",
+    "level": "Intermediate",
+    "def": {
+      "en": "The infinitive is the base form of a verb, usually with 'to'. It is used after certain verbs, adjectives and to show purpose.",
+      "fa": "مصدر شکل پایهٔ فعل است، معمولاً با «to». بعد از بعضی افعال و صفت‌ها و برای بیان هدف به کار می‌رود."
+    },
+    "formula": [
+      "to + verb:  want to go, decide to stay",
+      "هدف:  I came here to learn.",
+      "مصدر بدون to بعد از افعال وجهی:  can go, must stay"
+    ],
+    "notes": [
+      { "type": "key", "text": "بعضی افعال با مصدر می‌آیند (want, decide, hope, need) و بعضی با gerund (enjoy, avoid, finish)." },
+      { "type": "tip", "text": "برای بیان هدف، «to + verb» بسیار طبیعی است: «to improve my English»." },
+      { "type": "warn", "text": "بعد از افعال وجهی (can, must, should) مصدرِ بدون to می‌آید." }
+    ],
+    "examples": [
+      { "en": "I want to improve my English.", "fa": "می‌خواهم انگلیسی‌ام را بهتر کنم." },
+      { "en": "She decided to leave early.", "fa": "او تصمیم گرفت زود برود." },
+      { "en": "We came here to study.", "fa": "برای مطالعه به اینجا آمدیم." }
+    ],
+    "summary": "to + فعل بعد از افعالی مثل want/decide و برای بیان هدف؛ بعد از افعال وجهی بدون to."
+  },
+  {
+    "id": "adverbs-of-frequency",
+    "en": "Adverbs of Frequency",
+    "fa": "قیدهای تکرار",
+    "level": "Basic",
+    "def": {
+      "en": "Adverbs of frequency (always, usually, often, sometimes, rarely, never) say how often something happens.",
+      "fa": "قیدهای تکرار (always, usually, often, sometimes, rarely, never) می‌گویند کاری چند وقت یک‌بار انجام می‌شود."
+    },
+    "formula": [
+      "قبل از فعل اصلی:  Subject + adverb + verb",
+      "بعد از فعل to be:  Subject + be + adverb",
+      "always → usually → often → sometimes → rarely → never"
+    ],
+    "notes": [
+      { "type": "key", "text": "قید تکرار قبل از فعل اصلی ولی بعد از فعل to be می‌آید." },
+      { "type": "warn", "text": "never خودش منفی است؛ آن را با don't ترکیب نکن: «I never eat» نه «I don't never eat»." },
+      { "type": "tip", "text": "قیدهای چندکلمه‌ای (every day, once a week) معمولاً آخر جمله می‌آیند." }
+    ],
+    "examples": [
+      { "en": "She always arrives on time.", "fa": "او همیشه سر وقت می‌رسد." },
+      { "en": "I am usually tired after work.", "fa": "معمولاً بعد از کار خسته‌ام." },
+      { "en": "They rarely watch TV.", "fa": "آن‌ها به‌ندرت تلویزیون تماشا می‌کنند." }
+    ],
+    "summary": "قبل از فعل اصلی، بعد از to be. never منفیِ آماده است و don't نمی‌خواهد."
+  },
+  {
+    "id": "conditionals",
+    "en": "Conditionals (Type 1, 2, 3)",
+    "fa": "جملات شرطی (نوع ۱، ۲، ۳)",
+    "level": "Advanced",
+    "def": {
+      "en": "Conditionals describe the result of a condition: real (Type 1), unreal present (Type 2), or unreal past (Type 3).",
+      "fa": "جملات شرطی نتیجهٔ یک شرط را بیان می‌کنند: واقعی (نوع ۱)، غیرواقعیِ حال (نوع ۲) و غیرواقعیِ گذشته (نوع ۳)."
+    },
+    "formula": [
+      "نوع ۱ (واقعی):  If + present, will + verb",
+      "نوع ۲ (خیالیِ حال):  If + past, would + verb",
+      "نوع ۳ (خیالیِ گذشته):  If + past perfect, would have + p.p."
+    ],
+    "notes": [
+      { "type": "key", "text": "در نوع ۲، برای همه ضمیرها «were» به کار می‌رود: «If I were you…»." },
+      { "type": "warn", "text": "بعد از if در بند شرط از will استفاده نکن: «If it rains» نه «If it will rain»." },
+      { "type": "tip", "text": "نوع ۳ برای حسرت و پشیمانی از گذشته عالی است." }
+    ],
+    "examples": [
+      { "en": "If it rains, we will stay home.", "fa": "اگر باران بیاید، خانه می‌مانیم." },
+      { "en": "If I were rich, I would travel the world.", "fa": "اگر ثروتمند بودم، دور دنیا سفر می‌کردم." },
+      { "en": "If she had studied, she would have passed.", "fa": "اگر درس خوانده بود، قبول می‌شد." }
+    ],
+    "summary": "نوع ۱ واقعی (present/will)، نوع ۲ خیالیِ حال (past/would)، نوع ۳ خیالیِ گذشته (past perfect/would have)."
+  },
+  {
+    "id": "comparatives-superlatives",
+    "en": "Comparatives & Superlatives",
+    "fa": "صفات تفضیلی و عالی",
+    "level": "Basic",
+    "def": {
+      "en": "Comparatives compare two things; superlatives show the extreme among three or more.",
+      "fa": "صفت تفضیلی دو چیز را مقایسه می‌کند؛ صفت عالی برترین را در میان سه چیز یا بیشتر نشان می‌دهد."
+    },
+    "formula": [
+      "کوتاه:  adj + er … than  /  the + adj + est",
+      "بلند:  more + adj … than  /  the most + adj",
+      "بی‌قاعده:  good → better → best,  bad → worse → worst"
+    ],
+    "notes": [
+      { "type": "key", "text": "صفت‌های یک‌بخشی er/est و صفت‌های بلند more/most می‌گیرند." },
+      { "type": "warn", "text": "er و more را با هم نیاور: «more bigger» غلط است." },
+      { "type": "tip", "text": "قبل از صفت عالی معمولاً the می‌آید: «the best»." }
+    ],
+    "examples": [
+      { "en": "This car is faster than mine.", "fa": "این ماشین از مالِ من سریع‌تر است." },
+      { "en": "She is the most talented student.", "fa": "او بااستعدادترین دانش‌آموز است." },
+      { "en": "Today is worse than yesterday.", "fa": "امروز بدتر از دیروز است." }
+    ],
+    "summary": "کوتاه‌ها er/est و بلندها more/most. هرگز er و more را با هم نیاور."
+  },
+  {
+    "id": "articles",
+    "en": "Articles (a / an / the)",
+    "fa": "حروف تعریف",
+    "level": "Basic",
+    "def": {
+      "en": "Articles come before nouns: a/an for non-specific singular nouns, the for specific nouns.",
+      "fa": "حروف تعریف قبل از اسم می‌آیند: a/an برای اسمِ مفردِ نامعیّن و the برای اسمِ معیّن."
+    },
+    "formula": [
+      "a + صامت‌آوا:  a book, a university",
+      "an + مصوّت‌آوا:  an apple, an hour",
+      "the + اسمِ مشخص (شناخته‌شده برای هر دو طرف)"
+    ],
+    "notes": [
+      { "type": "key", "text": "انتخاب a یا an به صدای اول کلمه بستگی دارد، نه حرف: «an hour»، «a university»." },
+      { "type": "warn", "text": "اسم‌های غیرقابل شمارش و جمعِ کلی معمولاً a/an نمی‌گیرند." },
+      { "type": "tip", "text": "بار اول با a/an معرفی کن، بار دوم با the اشاره کن." }
+    ],
+    "examples": [
+      { "en": "I saw a dog. The dog was friendly.", "fa": "یک سگ دیدم. آن سگ مهربان بود." },
+      { "en": "She is an honest person.", "fa": "او آدمِ صادقی است." },
+      { "en": "The sun is bright today.", "fa": "امروز خورشید روشن است." }
+    ],
+    "summary": "a/an برای نامعیّن و بر اساس صدا؛ the برای چیزِ مشخصِ شناخته‌شده."
+  },
+  {
+    "id": "prepositions",
+    "en": "Prepositions",
+    "fa": "حروف اضافه",
+    "level": "Intermediate",
+    "def": {
+      "en": "Prepositions (in, on, at, to, for…) show relationships of time, place and direction between words.",
+      "fa": "حروف اضافه (in, on, at, to, for…) رابطهٔ زمان، مکان و جهت میان کلمات را نشان می‌دهند."
+    },
+    "formula": [
+      "زمان:  at (ساعت) · on (روز) · in (ماه/سال)",
+      "مکان:  at (نقطه) · on (سطح) · in (فضای بسته)",
+      "جهت:  to, into, onto, toward"
+    ],
+    "notes": [
+      { "type": "key", "text": "at ساعت، on روز، in ماه/سال: at 5, on Monday, in July." },
+      { "type": "tip", "text": "خیلی از حروف اضافه با فعل «کالوکیشن» می‌سازند: depend on, interested in." },
+      { "type": "warn", "text": "ترجمهٔ کلمه‌به‌کلمه از فارسی اغلب حرف اضافهٔ اشتباه می‌دهد؛ کالوکیشن‌ها را حفظ کن." }
+    ],
+    "examples": [
+      { "en": "The meeting is at 9 on Monday.", "fa": "جلسه ساعت ۹ دوشنبه است." },
+      { "en": "She was born in 1998.", "fa": "او در سال ۱۹۹۸ به دنیا آمد." },
+      { "en": "It depends on the weather.", "fa": "به هوا بستگی دارد." }
+    ],
+    "summary": "at/on/in برای زمان و مکان الگوی مشخصی دارند؛ کالوکیشن‌های فعل+حرف اضافه را حفظ کن."
+  },
+  {
+    "id": "passive-voice",
+    "en": "Passive Voice",
+    "fa": "جملات مجهول",
+    "level": "Advanced",
+    "def": {
+      "en": "In the passive voice, the focus is on the action or the object, not on who does the action.",
+      "fa": "در جملهٔ مجهول تمرکز روی خودِ عمل یا مفعول است، نه روی کسی که کار را انجام می‌دهد."
+    },
+    "formula": [
+      "be + past participle (شکل سوم فعل)",
+      "حال ساده:  is/are + p.p.   ·   گذشته:  was/were + p.p.",
+      "عامل (اختیاری):  … by + doer"
+    ],
+    "notes": [
+      { "type": "key", "text": "زمانِ جمله در فعل to be نشان داده می‌شود و فعل اصلی همیشه قسمت سوم است." },
+      { "type": "tip", "text": "وقتی عامل مهم یا نامعلوم نیست، مجهول طبیعی‌تر است: «The bridge was built in 1920.»" },
+      { "type": "warn", "text": "فقط افعال متعدی (که مفعول می‌گیرند) مجهول می‌شوند." }
+    ],
+    "examples": [
+      { "en": "The letter was written by Sara.", "fa": "نامه توسط سارا نوشته شد." },
+      { "en": "English is spoken all over the world.", "fa": "انگلیسی در سراسر دنیا صحبت می‌شود." },
+      { "en": "The car is being repaired.", "fa": "ماشین در حال تعمیر است." }
+    ],
+    "summary": "be (در زمان درست) + قسمت سوم فعل. تمرکز روی عمل است؛ عامل با by می‌آید."
+  },
+  {
+    "id": "relative-clauses",
+    "en": "Relative Clauses",
+    "fa": "جملات موصولی",
+    "level": "Advanced",
+    "def": {
+      "en": "Relative (adjective) clauses give more information about a noun, using who, which, that, whose, where.",
+      "fa": "جملات موصولی (وصفی) با who, which, that, whose, where اطلاعات بیشتری دربارهٔ یک اسم می‌دهند."
+    },
+    "formula": [
+      "اشخاص:  who / that   ·   اشیاء:  which / that",
+      "مالکیت:  whose   ·   مکان:  where",
+      "Noun + relative pronoun + clause"
+    ],
+    "notes": [
+      { "type": "key", "text": "who برای انسان، which برای اشیاء، that برای هر دو (در جملات تعریف‌کننده)." },
+      { "type": "tip", "text": "جملهٔ غیرضروری را با کاما جدا کن: «My brother, who lives in London, is a doctor.»" },
+      { "type": "warn", "text": "در جملات غیرضروری (با کاما) از that استفاده نکن؛ which/who بیاور." }
+    ],
+    "examples": [
+      { "en": "The man who called you is my uncle.", "fa": "مردی که به تو زنگ زد عموی من است." },
+      { "en": "This is the book that I love.", "fa": "این همان کتابی است که دوستش دارم." },
+      { "en": "She lives in a city where it never snows.", "fa": "او در شهری زندگی می‌کند که هرگز برف نمی‌بارد." }
+    ],
+    "summary": "who/which/that/whose/where اسم را توصیف می‌کنند. جملهٔ غیرضروری با کاما و بدون that."
+  },
+  {
+    "id": "adverbial-clauses",
+    "en": "Adverbial Clauses",
+    "fa": "جملات قیدی",
+    "level": "Advanced",
+    "def": {
+      "en": "Adverbial clauses act like an adverb, showing time, reason, condition or contrast, joined by words like when, because, although.",
+      "fa": "جملات قیدی مثل قید عمل می‌کنند و زمان، دلیل، شرط یا تضاد را نشان می‌دهند؛ با کلماتی مثل when, because, although می‌آیند."
+    },
+    "formula": [
+      "زمان:  when, while, before, after, as soon as",
+      "دلیل:  because, since, as",
+      "تضاد:  although, even though, though"
+    ],
+    "notes": [
+      { "type": "key", "text": "اگر جملهٔ قیدی اول بیاید، بعد از آن کاما می‌گذاریم: «Because it rained, we stayed.»" },
+      { "type": "tip", "text": "although و but را با هم در یک جمله نیاور؛ یکی کافی است." },
+      { "type": "warn", "text": "because (حرف ربط + جمله) با because of (حرف اضافه + اسم) فرق دارد." }
+    ],
+    "examples": [
+      { "en": "I called you as soon as I arrived.", "fa": "به‌محض رسیدن به تو زنگ زدم." },
+      { "en": "Although he was tired, he kept working.", "fa": "با اینکه خسته بود، به کار ادامه داد." },
+      { "en": "We stayed home because it was raining.", "fa": "چون باران می‌بارید خانه ماندیم." }
+    ],
+    "summary": "با when/because/although… زمان، دلیل یا تضاد می‌سازند. جملهٔ اول با کاما جدا می‌شود."
+  },
+  {
+    "id": "compound-sentences",
+    "en": "Compound Sentences",
+    "fa": "جملات مرکب هم‌پایه",
+    "level": "Intermediate",
+    "def": {
+      "en": "A compound sentence joins two independent clauses with a coordinating conjunction (FANBOYS: for, and, nor, but, or, yet, so).",
+      "fa": "جملهٔ مرکب دو جملهٔ مستقل را با حرف ربط هم‌پایه (FANBOYS: for, and, nor, but, or, yet, so) به هم وصل می‌کند."
+    },
+    "formula": [
+      "Independent clause + , + FANBOYS + independent clause",
+      "for · and · nor · but · or · yet · so",
+      "یا با نقطه‌ویرگول:  clause ; clause"
+    ],
+    "notes": [
+      { "type": "key", "text": "قبل از حرف ربط هم‌پایه که دو جملهٔ کامل را وصل می‌کند، کاما بگذار." },
+      { "type": "warn", "text": "دو جملهٔ مستقل را فقط با کاما به هم نچسبان (comma splice)؛ حرف ربط یا نقطه‌ویرگول لازم است." },
+      { "type": "tip", "text": "so نتیجه، but تضاد، and افزودن، or انتخاب را نشان می‌دهد." }
+    ],
+    "examples": [
+      { "en": "I was tired, so I went to bed.", "fa": "خسته بودم، برای همین خوابیدم." },
+      { "en": "She studied hard, but she failed.", "fa": "او سخت درس خواند، اما رد شد." },
+      { "en": "You can call me, or you can send a text.", "fa": "می‌توانی زنگ بزنی یا پیام بفرستی." }
+    ],
+    "summary": "دو جملهٔ مستقل + کاما + یکی از FANBOYS. از comma splice پرهیز کن."
+  },
+  {
+    "id": "reported-speech",
+    "en": "Reported Speech",
+    "fa": "نقل قول غیرمستقیم",
+    "level": "Advanced",
+    "def": {
+      "en": "Reported speech tells what someone said without quoting them exactly; tenses and pronouns usually shift back.",
+      "fa": "نقل قول غیرمستقیم می‌گوید کسی چه گفته، بدون آوردن عین کلماتش؛ معمولاً زمان فعل و ضمیرها یک پله به عقب می‌روند."
+    },
+    "formula": [
+      "present → past:  «I am tired» → He said he was tired.",
+      "will → would · can → could · must → had to",
+      "سؤال:  He asked + if/whether + subject + verb"
+    ],
+    "notes": [
+      { "type": "key", "text": "زمانِ فعل معمولاً یک پله به عقب می‌رود: present → past، past → past perfect." },
+      { "type": "warn", "text": "در سؤالِ غیرمستقیم ترتیب جمله خبری می‌شود: «He asked where I lived» نه «where did I live»." },
+      { "type": "tip", "text": "کلمات زمان/مکان هم تغییر می‌کنند: now → then, today → that day, here → there." }
+    ],
+    "examples": [
+      { "en": "She said she was busy.", "fa": "او گفت که مشغول است." },
+      { "en": "He told me he would call later.", "fa": "او به من گفت که بعداً زنگ می‌زند." },
+      { "en": "They asked if I needed help.", "fa": "آن‌ها پرسیدند آیا کمک می‌خواهم." }
+    ],
+    "summary": "زمان و ضمیرها یک پله عقب می‌روند و ترتیب سؤال خبری می‌شود. say/tell/ask را درست به کار ببر."
+  }
+]

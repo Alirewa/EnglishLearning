@@ -17,6 +17,7 @@ function defaultData() {
     quizzes: [],
     planner: { dailyTasks: [], completions: {} },
     classes: [],
+    classNotes: {},
     stats: { streak: 0, lastActive: null, dailyActivity: {} },
     ai: { history: [] },
     settings: {

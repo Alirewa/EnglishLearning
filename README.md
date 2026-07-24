@@ -22,11 +22,11 @@ Created by [**@Alirewa**](https://github.com/Alirewa) · ⭐ Star the repo to su
 | | |
 |---|---|
 | 📚 **Vocabulary + Flashcards** | Add your own words with meaning, example and tags. Review with a spaced-repetition (SM-2) engine that schedules each card for the perfect moment. |
-| 📝 **Grammar** | 16 ready-made grammar topics as blank canvases — fill each with your own notes, examples and exercises. |
+| 📝 **Grammar** | 21 ready-made grammar topics with clear Persian explanations, build formulas, highlighted key notes / common mistakes, examples with translations, and space for your own notes. |
 | 🎯 **Quizzes** | Auto-generated multiple-choice (both directions) and typing quizzes built from your own vocabulary. |
 | 🔤 **Translate & Pronounce** | English ⇄ Persian translation (Google Translate or MyMemory) plus offline text-to-speech and a dictionary with IPA. |
 | ✨ **AI Assistant** | Bring your own OpenAI-compatible key (OpenRouter, Groq, Together, …) for an English tutor: explain grammar, generate examples, correct writing, practise conversation. |
-| 📅 **Planner** | Daily practice tasks and a weekly online-class schedule, wired into your streak. |
+| 📅 **Planner** | Daily practice tasks and a weekly online-class schedule wired into your streak — plus **per-session class notes**: jot down what the teacher says on class day and browse notes from any past date. |
 | 📊 **Progress & Stats** | Streak, learned-word count, quiz accuracy, and a 7-day activity chart. |
 | ⚙️ **Deeply customizable** | Light/dark themes, 9 accent colors, font-size scaling, Vazirmatn/Pelak fonts, fullscreen ⇄ windowed, run-at-startup, and full English/Persian UI with RTL. |
 
@@ -38,12 +38,22 @@ All learning data is stored **locally** on your machine. Only translation and th
 
 Grab the latest **`EnglishHub-Setup-x.y.z.exe`** from the [**Releases**](https://github.com/Alirewa/EnglishLearning/releases) page.
 
-The installer is a guided wizard that:
-1. Shows the license, copyright and author information.
-2. Lets you choose the install location and create Desktop / Start-menu shortcuts.
-3. Offers to run EnglishHub automatically at Windows startup.
-
 A single installer supports both **64-bit (x64)** and **32-bit (x86)** Windows 10/11.
+
+### Installation guide (step by step)
+
+1. **Download** `EnglishHub-Setup-x.y.z.exe` from [Releases](https://github.com/Alirewa/EnglishLearning/releases).
+2. **Run** it. If Windows SmartScreen appears, click *More info → Run anyway* (the app is unsigned but safe).
+3. **Welcome / already installed** — on a fresh machine you'll see a welcome screen. If EnglishHub is **already installed**, the wizard asks whether you want to **Reinstall / Repair** or **Uninstall (remove completely)**.
+4. **License** — read the terms, copyright and author (@Alirewa) and continue.
+5. **Options** — tick *Run at Windows startup* if you like, and use the GitHub link to support the developer.
+6. **Location & shortcuts** — choose the install folder; Desktop and Start-menu shortcuts are created for you.
+7. **Finish** — launch EnglishHub. Press **F11** any time to toggle fullscreen.
+
+To **uninstall** later: re-run the installer and choose *Uninstall*, or use Windows *Settings → Apps → EnglishHub → Uninstall*.
+
+All your data (words, grammar notes, class notes, stats) is stored locally under
+`%APPDATA%\englishhub\` and is kept when you reinstall or update.
 
 ---
 
@@ -108,6 +118,16 @@ englishhub/
 ├─ build/             # NSIS license + custom installer script
 └─ tools/gen-icon.js  # app-icon generator
 ```
+
+---
+
+## 🗂️ Versions
+
+See the [**Releases**](https://github.com/Alirewa/EnglishLearning/releases) page for every version and its installer, and the [CHANGELOG](CHANGELOG.md) for what changed.
+
+| Version | Highlights |
+|---|---|
+| **1.0.0** | First release — vocabulary/SRS, 21 grammar topics, quizzes, translation, AI tutor, planner with class notes, stats, and the x64/x86 installer. |
 
 ---
 
