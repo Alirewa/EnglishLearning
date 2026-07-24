@@ -23,6 +23,7 @@ Created by [**@Alirewa**](https://github.com/Alirewa) · ⭐ Star the repo to su
 |---|---|
 | 📚 **Vocabulary + Flashcards** | Add your own words with meaning, example and tags. Review with a spaced-repetition (SM-2) engine that schedules each card for the perfect moment. |
 | 📝 **Grammar** | 21 ready-made grammar topics with clear Persian explanations, build formulas, highlighted key notes / common mistakes, examples with translations, and space for your own notes. |
+| 💬 **Free Discussion** | Speaking-practice situations (e.g. travel, daily routines): a question appears in the center and a **timer** starts — answer using the 3 target words, which light up as you use them. |
 | 🎯 **Quizzes** | Auto-generated multiple-choice (both directions) and typing quizzes built from your own vocabulary. |
 | 🔤 **Translate & Pronounce** | English ⇄ Persian translation (Google Translate or MyMemory) plus offline text-to-speech and a dictionary with IPA. |
 | ✨ **AI Assistant** | Bring your own OpenAI-compatible key (OpenRouter, Groq, Together, …) for an English tutor: explain grammar, generate examples, correct writing, practise conversation. |
@@ -97,6 +98,14 @@ option, **Pelak**, is a commercial font: it is **not included in this repository
 public releases**. If you own a Pelak license, drop the web-font files into
 `assets/fonts/pelak/` locally and it becomes selectable in Settings. Please support the
 Pelak type foundry by purchasing a license.
+
+## 💬 Free Discussion content
+
+The **Free Discussion** speaking module is based on third-party course material
+(*Ferman Free Discussion Course* by Reza Bahrami — ferman.org). Out of respect for the
+author, that content (`data/discussion-content.json`) is **not included in this
+repository or in public releases**; the app loads it locally when present and shows a
+friendly notice when it isn't. Please support the original author.
 
 ---
 

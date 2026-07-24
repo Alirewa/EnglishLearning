@@ -9,6 +9,9 @@ dist-portable/
 # commercial font — NOT redistributed publicly (support the Pelak foundry)
 assets/fonts/pelak/
 
+# third-party course material (Ferman FDC by Reza Bahrami) — local use only, not republished
+data/discussion-content.json
+
 # local preview harness (not shipped)
 preview.html
 
