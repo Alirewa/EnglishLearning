@@ -1,0 +1,73 @@
+{
+  "name": "englishhub",
+  "version": "1.0.0",
+  "description": "EnglishHub — a Windows desktop app for learning English (English/Persian) with flashcards, spaced repetition, grammar, quizzes, translation, an AI tutor and progress tracking.",
+  "main": "main.js",
+  "author": {
+    "name": "Alirewa",
+    "url": "https://github.com/Alirewa"
+  },
+  "homepage": "https://github.com/Alirewa/EnglishLearning",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Alirewa/EnglishLearning.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "icon": "node tools/gen-icon.js",
+    "pack": "electron-packager . EnglishHub --platform=win32 --arch=x64 --icon=assets/icon.ico --out=dist-portable --overwrite --ignore=dist --ignore=dist-portable --ignore=tools",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.0.4",
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.alirewa.englishhub",
+    "productName": "EnglishHub",
+    "copyright": "Copyright © 2026 Alirewa",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "src/**/*",
+      "styles/**/*",
+      "data/**/*",
+      "assets/**/*",
+      "!preview.html"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64",
+            "ia32"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "license": "build/license.txt",
+      "include": "build/installer.nsh",
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico",
+      "installerHeaderIcon": "assets/icon.ico",
+      "shortcutName": "EnglishHub",
+      "artifactName": "EnglishHub-Setup-${version}.${ext}"
+    }
+  }
+}

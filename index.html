@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:;"
+    />
+    <title>EnglishHub</title>
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-logo">EH</span>
+          <span class="brand-name">EnglishHub</span>
+        </div>
+        <nav id="nav" class="nav"></nav>
+        <div class="sidebar-footer">
+          <span id="streak-chip" class="streak-chip"></span>
+        </div>
+      </aside>
+      <main class="content">
+        <header class="topbar">
+          <h1 id="view-title">Dashboard</h1>
+          <div class="topbar-actions" id="topbar-actions"></div>
+        </header>
+        <section id="view" class="view"></section>
+      </main>
+    </div>
+    <div id="toast" class="toast"></div>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+EnglishHub — English Learning Application
+Copyright (c) 2026 Alirewa. All rights reserved.
+
+Author:   @Alirewa
+GitHub:   https://github.com/Alirewa
+Project:  https://github.com/Alirewa/EnglishLearning
+
+--------------------------------------------------------------------
+TERMS OF USE / END-USER LICENSE AGREEMENT
+--------------------------------------------------------------------
+
+1. This software ("EnglishHub") is created and owned by Alirewa.
+
+2. You may install and use this application on your personal computer
+   free of charge for personal, non-commercial language-learning use.
+
+3. Copyright & Attribution
+   All rights to the source code, design, and name belong to the
+   author (@Alirewa). You must not remove or alter the author's
+   attribution, and you must not claim this work as your own.
+
+4. Redistribution
+   You may share the original, unmodified installer. Selling this
+   software or presenting it as your own product is not permitted
+   without the author's written consent.
+
+5. Third-party fonts
+   The application ships with the Vazirmatn font (SIL Open Font
+   License). The commercial "Pelak" font is NOT distributed with the
+   public release; it is available only where the user holds a valid
+   license. Please support the Pelak type foundry by purchasing a
+   license if you wish to use it.
+
+6. No Warranty
+   This software is provided "AS IS", without warranty of any kind.
+   The author is not liable for any damage arising from its use.
+
+7. Online features
+   Translation and AI-assistant features connect to third-party
+   online services. Use of those services is subject to their own
+   terms. No personal data is collected by this application; all
+   learning data is stored locally on your device.
+
+By continuing with this installation you agree to these terms.
+
+To support the developer, please visit and star the project on
+GitHub:  https://github.com/Alirewa/EnglishLearning
