@@ -554,5 +554,219 @@
       { "en": "They asked if I needed help.", "fa": "آن‌ها پرسیدند آیا کمک می‌خواهم." }
     ],
     "summary": "زمان و ضمیرها یک پله عقب می‌روند و ترتیب سؤال خبری می‌شود. say/tell/ask را درست به کار ببر."
+  },
+  {
+    "id": "past-perfect",
+    "en": "Past Perfect",
+    "fa": "زمان گذشتهٔ کامل",
+    "level": "Intermediate",
+    "def": {
+      "en": "The past perfect shows that one action happened before another action or time in the past.",
+      "fa": "گذشتهٔ کامل نشان می‌دهد کاری قبل از کاری دیگر یا قبل از زمانی مشخص در گذشته اتفاق افتاده است."
+    },
+    "formula": [
+      "مثبت:  Subject + had + past participle (شکل سوم فعل)",
+      "منفی:  Subject + had not (hadn't) + past participle",
+      "سؤالی:  Had + subject + past participle ?"
+    ],
+    "notes": [
+      { "type": "key", "text": "برای همهٔ ضمیرها فقط had به کار می‌رود، فرقی با شخص ندارد." },
+      { "type": "warn", "text": "اگر فقط یک کار در گذشته اتفاق افتاده، گذشتهٔ ساده کافی است؛ past perfect فقط برای مقایسهٔ دو زمان لازم است." },
+      { "type": "tip", "text": "کلمات نشانه: before, after, already, by the time, when." }
+    ],
+    "examples": [
+      { "en": "I had finished dinner before he arrived.", "fa": "قبل از اینکه او برسد، شام را تمام کرده بودم." },
+      { "en": "She had never seen snow before that trip.", "fa": "او قبل از آن سفر هرگز برف ندیده بود." },
+      { "en": "By the time we got there, the movie had already started.", "fa": "تا وقتی رسیدیم، فیلم قبلاً شروع شده بود." },
+      { "en": "Had you eaten before the meeting started?", "fa": "قبل از شروع جلسه چیزی خورده بودی؟" }
+    ],
+    "summary": "had + قسمت سوم فعل برای کاری که پیش از کاری دیگر در گذشته تمام شده بود. برای مقایسهٔ دو نقطهٔ زمانی گذشته به کار می‌رود."
+  },
+  {
+    "id": "present-perfect-continuous",
+    "en": "Present Perfect Continuous",
+    "fa": "زمان حال کاملِ استمراری",
+    "level": "Advanced",
+    "def": {
+      "en": "The present perfect continuous emphasizes the duration of an action that started in the past and continues (or just stopped) with a present result.",
+      "fa": "حال کامل استمراری روی طول‌مدت کاری تأکید می‌کند که در گذشته شروع شده و ادامه دارد (یا همین الان تمام شده) و اثرش در حال محسوس است."
+    },
+    "formula": [
+      "مثبت:  Subject + have/has + been + verb-ing",
+      "منفی:  Subject + have/has + not + been + verb-ing",
+      "سؤالی:  Have/Has + subject + been + verb-ing ?"
+    ],
+    "notes": [
+      { "type": "key", "text": "تأکید روی «مدت زمان» است، نه فقط تکمیل کار: «I have been studying for three hours.»" },
+      { "type": "warn", "text": "افعال حالتی (know, believe, own) معمولاً در این زمان به کار نمی‌روند." },
+      { "type": "tip", "text": "کلمات نشانه: for, since, all day, lately, recently." }
+    ],
+    "examples": [
+      { "en": "I have been waiting for you for an hour.", "fa": "یک ساعت است منتظرت هستم." },
+      { "en": "She has been working here since 2020.", "fa": "او از ۲۰۲۰ اینجا کار می‌کند." },
+      { "en": "They have been arguing all morning.", "fa": "آن‌ها تمام صبح بحث می‌کرده‌اند." },
+      { "en": "Have you been exercising lately?", "fa": "اخیراً ورزش می‌کرده‌ای؟" }
+    ],
+    "summary": "have/has been + فعلِ ing، برای تأکید روی مدت یک کارِ ادامه‌دار که از گذشته تا حال کشیده شده."
+  },
+  {
+    "id": "future-continuous",
+    "en": "Future Continuous",
+    "fa": "زمان آیندهٔ استمراری",
+    "level": "Advanced",
+    "def": {
+      "en": "The future continuous describes an action that will be in progress at a specific time in the future.",
+      "fa": "آیندهٔ استمراری کاری را نشان می‌دهد که در لحظه‌ای مشخص از آینده در حال انجام خواهد بود."
+    },
+    "formula": [
+      "مثبت:  Subject + will + be + verb-ing",
+      "منفی:  Subject + will not (won't) + be + verb-ing",
+      "سؤالی:  Will + subject + be + verb-ing ?"
+    ],
+    "notes": [
+      { "type": "key", "text": "معمولاً با قید زمانِ آینده می‌آید: «at 8 p.m. tomorrow», «this time next week»." },
+      { "type": "tip", "text": "برای پرسیدن مؤدبانهٔ برنامه‌های کسی هم به کار می‌رود: «Will you be using the car tonight?»" },
+      { "type": "warn", "text": "با گذشتهٔ استمراری اشتباه نگیر؛ اینجا will لازم است، نه was/were." }
+    ],
+    "examples": [
+      { "en": "This time tomorrow, I will be flying to London.", "fa": "فردا همین موقع، در حال پرواز به لندن خواهم بود." },
+      { "en": "She will be working late tonight.", "fa": "او امشب تا دیر وقت کار خواهد کرد." },
+      { "en": "Will you be staying for dinner?", "fa": "برای شام می‌مانی؟" }
+    ],
+    "summary": "will be + فعلِ ing برای کاری که در لحظه‌ای مشخص از آینده در جریان خواهد بود."
+  },
+  {
+    "id": "future-perfect",
+    "en": "Future Perfect",
+    "fa": "زمان آیندهٔ کامل",
+    "level": "Advanced",
+    "def": {
+      "en": "The future perfect describes an action that will be completed before a specific point in the future.",
+      "fa": "آیندهٔ کامل کاری را نشان می‌دهد که پیش از لحظه‌ای مشخص در آینده کامل خواهد شد."
+    },
+    "formula": [
+      "مثبت:  Subject + will have + past participle",
+      "منفی:  Subject + will not have + past participle",
+      "سؤالی:  Will + subject + have + past participle ?"
+    ],
+    "notes": [
+      { "type": "key", "text": "همیشه با یک زمانِ آیندهٔ مشخص همراه است: «by 2027», «by the time you arrive»." },
+      { "type": "tip", "text": "برای بیان اینکه کاری تا فلان زمان تمام خواهد بود، این زمان دقیق‌ترین انتخاب است." },
+      { "type": "warn", "text": "will have را با have will اشتباه نگیر؛ ترتیب همیشه will + have + قسمت سوم است." }
+    ],
+    "examples": [
+      { "en": "By next year, I will have finished my degree.", "fa": "تا سال بعد، مدرکم را تمام کرده خواهم بود." },
+      { "en": "She will have left by the time you get there.", "fa": "تا وقتی برسی، او رفته خواهد بود." },
+      { "en": "Will they have completed the project by Friday?", "fa": "تا جمعه پروژه را تمام کرده خواهند بود؟" }
+    ],
+    "summary": "will have + قسمت سوم فعل، برای کاری که تا نقطه‌ای مشخص در آینده کامل می‌شود."
+  },
+  {
+    "id": "gerunds",
+    "en": "Gerunds (verb + -ing as a noun)",
+    "fa": "اسم مصدر (فعل با ing به‌عنوان اسم)",
+    "level": "Intermediate",
+    "def": {
+      "en": "A gerund is the -ing form of a verb used as a noun — as a subject, object, or after certain verbs and prepositions.",
+      "fa": "اسم مصدر شکل ing فعل است که مثل اسم به کار می‌رود — می‌تواند نهاد، مفعول، یا بعد از بعضی افعال و حروف اضافه بیاید."
+    },
+    "formula": [
+      "نهاد جمله:  Swimming is good exercise.",
+      "بعد از فعل‌های خاص:  enjoy / avoid / finish / suggest + verb-ing",
+      "بعد از حرف اضافه:  interested in, good at, afraid of + verb-ing"
+    ],
+    "notes": [
+      { "type": "key", "text": "بعد از حرف اضافه همیشه gerund می‌آید، نه مصدر: «good at cooking» نه «good at to cook»." },
+      { "type": "warn", "text": "افعالی مثل enjoy, avoid, finish, mind با gerund می‌آیند نه با مصدر." },
+      { "type": "tip", "text": "بعضی افعال (like, love, start, begin) با هر دو gerund و مصدر درست‌اند و معنا تقریباً یکسان است." }
+    ],
+    "examples": [
+      { "en": "I enjoy reading before bed.", "fa": "خواندن کتاب قبل از خواب را دوست دارم." },
+      { "en": "She is good at solving problems.", "fa": "او در حل مسئله خوب است." },
+      { "en": "Smoking is bad for your health.", "fa": "سیگارکشیدن برای سلامتی بد است." },
+      { "en": "They finished cleaning the house.", "fa": "آن‌ها تمیزکردن خانه را تمام کردند." }
+    ],
+    "summary": "فعل + ing وقتی مثل اسم عمل می‌کند: بعد از حرف اضافه همیشه، و بعد از افعال خاصی مثل enjoy/avoid/finish."
+  },
+  {
+    "id": "used-to-would",
+    "en": "Used to / Would (past habits)",
+    "fa": "used to / would (عادت‌های گذشته)",
+    "level": "Intermediate",
+    "def": {
+      "en": "'Used to' and 'would' describe repeated actions or states that were true in the past but are not true now.",
+      "fa": "«used to» و «would» عادت‌ها یا وضعیت‌هایی را نشان می‌دهند که در گذشته تکرار می‌شدند اما الان دیگر درست نیستند."
+    },
+    "formula": [
+      "used to + verb  (برای عادت و حالت):  I used to live in Paris.",
+      "would + verb  (فقط برای عادت‌های تکراری، نه حالت):  We would play outside for hours.",
+      "منفی/سؤالی used to:  didn't use to / Did … use to ?"
+    ],
+    "notes": [
+      { "type": "key", "text": "used to هم برای عادت و هم برای حالت/وضعیت (بودن، داشتن) به کار می‌رود؛ would فقط برای عادت‌های تکراری." },
+      { "type": "warn", "text": "would برای حالت (state) اشتباه است: «I would live in Paris» به معنای عادت گذشته غلط است؛ باید used to بیاید." },
+      { "type": "tip", "text": "در منفی و سؤالی، used to به use to برمی‌گردد: «I didn't use to like coffee.»" }
+    ],
+    "examples": [
+      { "en": "I used to hate vegetables when I was a kid.", "fa": "بچه که بودم از سبزیجات متنفر بودم." },
+      { "en": "We would visit our grandparents every summer.", "fa": "هر تابستان به دیدن پدربزرگ و مادربزرگمان می‌رفتیم." },
+      { "en": "She didn't use to like coffee, but now she loves it.", "fa": "او قبلاً قهوه دوست نداشت، ولی حالا عاشقش است." },
+      { "en": "Did you use to play an instrument?", "fa": "قبلاً سازی می‌نواختی؟" }
+    ],
+    "summary": "used to برای عادت یا حالتِ گذشته که دیگر نیست؛ would فقط برای عادت‌های تکراری (نه حالت)."
+  },
+  {
+    "id": "phrasal-verbs",
+    "en": "Phrasal Verbs",
+    "fa": "افعال عبارتی",
+    "level": "Intermediate",
+    "def": {
+      "en": "A phrasal verb is a verb combined with a preposition or adverb (or both) that creates a new meaning, often different from the original verb.",
+      "fa": "فعل عبارتی ترکیب یک فعل با یک حرف اضافه یا قید (یا هر دو) است که معنایی تازه می‌سازد، اغلب کاملاً متفاوت از معنای فعل اصلی."
+    },
+    "formula": [
+      "جدایی‌ناپذیر:  verb + preposition  (مثل look after)",
+      "جدایی‌پذیر:  verb + particle + object  یا  verb + object + particle  (مثل turn off / turn the light off)",
+      "با ضمیر، فعل جدایی‌پذیر باید جدا شود:  turn it off (نه turn off it)"
+    ],
+    "notes": [
+      { "type": "key", "text": "معنای فعل عبارتی را نمی‌توان از تک‌تک کلمات حدس زد؛ باید مثل یک واحد حفظ شود." },
+      { "type": "warn", "text": "وقتی مفعول ضمیر است، در افعال جدایی‌پذیر حتماً باید بین فعل و ذره بیاید: «give it up» نه «give up it»." },
+      { "type": "tip", "text": "برخی افعال عبارتی رایج: give up (ترک کردن), look after (مراقبت کردن), run into (تصادفاً دیدن), find out (فهمیدن)." }
+    ],
+    "examples": [
+      { "en": "She finally gave up smoking.", "fa": "او بالاخره سیگار را ترک کرد." },
+      { "en": "Can you look after my dog this weekend?", "fa": "می‌توانی این آخر هفته از سگم مراقبت کنی؟" },
+      { "en": "I ran into an old friend at the mall.", "fa": "توی پاساژ به یک دوست قدیمی برخوردم." },
+      { "en": "Please turn off the lights before you leave.", "fa": "لطفاً قبل از رفتن چراغ‌ها را خاموش کن." }
+    ],
+    "summary": "فعل + قید/حرف‌اضافه با معنای تازه. در نوع جدایی‌پذیر، ضمیر مفعولی حتماً وسط قرار می‌گیرد."
+  },
+  {
+    "id": "question-tags",
+    "en": "Question Tags",
+    "fa": "سؤال‌های الحاقی (Tag Questions)",
+    "level": "Intermediate",
+    "def": {
+      "en": "A question tag is a short question added to the end of a statement to confirm information or invite agreement.",
+      "fa": "سؤال الحاقی یک سؤال کوتاه است که به انتهای جملهٔ خبری اضافه می‌شود تا اطلاعاتی تأیید شود یا موافقت طرف مقابل جلب شود."
+    },
+    "formula": [
+      "جملهٔ مثبت → تگ منفی:  You are tired, aren't you?",
+      "جملهٔ منفی → تگ مثبت:  You aren't tired, are you?",
+      "تگ از همان فعل کمکی جمله ساخته می‌شود (be / do / have / modal)"
+    ],
+    "notes": [
+      { "type": "key", "text": "اگر جمله فعل کمکی نداشته باشد، از do/does/did در تگ استفاده می‌شود: «She likes tea, doesn't she?»" },
+      { "type": "warn", "text": "تگِ «I am» به‌صورت استثنا «aren't I؟» می‌شود، نه «amn't I»." },
+      { "type": "tip", "text": "لحن صدا معنا را تغییر می‌دهد: آهنگ رو به پایین = تأیید ساده، آهنگ رو به بالا = سؤال واقعی." }
+    ],
+    "examples": [
+      { "en": "This is your book, isn't it?", "fa": "این کتاب توست، نه؟" },
+      { "en": "You don't like spicy food, do you?", "fa": "غذای تند دوست نداری، درسته؟" },
+      { "en": "They have finished, haven't they?", "fa": "آن‌ها تمام کرده‌اند، مگر نه؟" },
+      { "en": "I'm invited too, aren't I?", "fa": "من هم دعوتم، نه؟" }
+    ],
+    "summary": "جملهٔ مثبت + تگ منفی، جملهٔ منفی + تگ مثبت. تگ همیشه از فعل کمکیِ خودِ جمله ساخته می‌شود."
   }
 ]

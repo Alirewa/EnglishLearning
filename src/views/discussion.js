@@ -80,16 +80,123 @@ function renderList() {
     c.addEventListener('click', () => {
       topic = data.topics.find((x) => x.id === c.dataset.id);
       qIndex = 0;
-      renderPractice();
+      renderLesson();
     })
   );
 }
 
-function wordMeaning(w) {
-  const found = (topic.words || []).find((x) => x.en.toLowerCase() === w.toLowerCase());
-  return found ? found.fa : '';
+// ---------------- گام ۱: آموزش (مکالمهٔ نمونه + واژگان) ----------------
+let playingAll = false;
+let playIndex = 0;
+
+function renderLesson() {
+  stopTimer();
+  playingAll = false;
+
+  container.innerHTML = `
+    <div class="section-head">
+      <h2>${icon('chat', 18)} ${esc(topic.title)} <span class="muted ltr" style="font-size:14px">${esc(
+    topic.fa || ''
+  )}</span></h2>
+      <button class="btn ghost" id="back">${icon('arrowLeft', 16)} ${t('back')}</button>
+    </div>
+
+    <div class="dc-lesson">
+      ${topic.intro ? `<div class="dc-intro">${esc(topic.intro)}</div>` : ''}
+
+      <div class="gr-block">
+        <div class="gr-h">${icon('chat', 15)} ${t('dcModelConversation')}</div>
+        <div class="btn-row" style="margin-bottom:12px">
+          <button class="btn sm ghost" id="play-all">${icon('play', 15)} ${t('dcPlayAll')}</button>
+        </div>
+        <div class="dc-convo" id="dc-convo">
+          ${(topic.conversation || [])
+            .map(
+              (line, i) => `
+            <div class="dc-line spk-${line.s.toLowerCase()}" data-i="${i}">
+              <span class="dc-speaker">${esc(line.s)}</span>
+              <span>${esc(line.en)}</span>
+            </div>`
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div class="gr-block">
+        <div class="gr-h">${icon('languages', 15)} ${t('dcWordBank')}</div>
+        <div class="dc-vocab-grid">
+          ${(topic.words || [])
+            .map(
+              (w) => `
+            <div class="dc-vocab-card" data-w="${esc(w.en)}">
+              <div class="dv-en">${esc(w.en)}</div>
+              ${w.ph ? `<div class="dv-ph">${esc(w.ph)}</div>` : ''}
+              <div class="dv-fa">${esc(w.fa)}</div>
+            </div>`
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div class="btn-row" style="justify-content:center;margin-top:8px">
+        <button class="btn primary" id="go-practice">${icon('target', 18)} ${t('dcGoToPractice')}</button>
+      </div>
+    </div>`;
+
+  container.querySelector('#back').addEventListener('click', () => {
+    topic = null;
+    renderList();
+  });
+
+  container.querySelectorAll('.dc-line').forEach((el2) =>
+    el2.addEventListener('click', () => speak(topic.conversation[Number(el2.dataset.i)].en))
+  );
+  container.querySelectorAll('.dc-vocab-card').forEach((el2) =>
+    el2.addEventListener('click', () => speak(el2.dataset.w))
+  );
+
+  const playBtn = container.querySelector('#play-all');
+  playBtn.addEventListener('click', () => {
+    if (playingAll) {
+      playingAll = false;
+      playBtn.innerHTML = `${icon('play', 15)} ${t('dcPlayAll')}`;
+    } else {
+      playingAll = true;
+      playIndex = 0;
+      playBtn.innerHTML = `${icon('pause', 15)} ${t('dcStop')}`;
+      playNextLine();
+    }
+  });
+
+  container.querySelector('#go-practice').addEventListener('click', () => {
+    qIndex = 0;
+    renderPractice();
+  });
 }
 
+function playNextLine() {
+  if (!playingAll || !topic) return;
+  const lines = topic.conversation || [];
+  if (playIndex >= lines.length) {
+    playingAll = false;
+    const btn = container.querySelector('#play-all');
+    if (btn) btn.innerHTML = `${icon('play', 15)} ${t('dcPlayAll')}`;
+    return;
+  }
+  const lineEl = container.querySelector(`.dc-line[data-i="${playIndex}"]`);
+  container.querySelectorAll('.dc-line').forEach((x) => x.style.outline = '');
+  if (lineEl) {
+    lineEl.style.outline = '2px solid var(--primary)';
+    lineEl.scrollIntoView({ block: 'nearest' });
+  }
+  speak(lines[playIndex].en);
+  const words = lines[playIndex].en.split(' ').length;
+  const delay = Math.max(1400, words * 340);
+  playIndex += 1;
+  setTimeout(playNextLine, delay);
+}
+
+// ---------------- گام ۲: تمرین با تایمر ----------------
 function renderPractice() {
   stopTimer();
   const prompt = topic.prompts[qIndex];
@@ -97,7 +204,7 @@ function renderPractice() {
   container.innerHTML = `
     <div class="section-head">
       <h2>${icon('chat', 18)} ${esc(topic.title)}</h2>
-      <button class="btn ghost" id="back">${icon('arrowLeft', 16)} ${t('back')}</button>
+      <button class="btn ghost" id="back-lesson">${icon('arrowLeft', 16)} ${t('dcBackToLesson')}</button>
     </div>
 
     <div class="dc-practice">
@@ -157,9 +264,9 @@ function renderPractice() {
   counted = false;
   updateTime();
 
-  container.querySelector('#back').addEventListener('click', () => {
+  container.querySelector('#back-lesson').addEventListener('click', () => {
     stopTimer();
-    renderList();
+    renderLesson();
   });
   container.querySelector('#say-q').addEventListener('click', () => speak(prompt.q));
 
@@ -217,6 +324,11 @@ function renderPractice() {
     qIndex = Math.floor(Math.random() * topic.prompts.length);
     renderPractice();
   });
+}
+
+function wordMeaning(w) {
+  const found = (topic.words || []).find((x) => x.en.toLowerCase() === w.toLowerCase());
+  return found ? found.fa : '';
 }
 
 function usedWords(prompt, text) {

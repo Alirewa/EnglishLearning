@@ -1,8 +1,6 @@
 // سیستم چندزبانه — پیش‌فرض انگلیسی، قابل تغییر به فارسی
 let lang = 'en';
 
-const FA_DIGITS = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
-
 export function setLang(l) {
   lang = l === 'fa' ? 'fa' : 'en';
   document.documentElement.lang = lang;
@@ -17,8 +15,8 @@ export function t(key, vars) {
   if (vars) Object.keys(vars).forEach((k) => (s = s.replace(new RegExp('\\{' + k + '\\}', 'g'), vars[k])));
   return s;
 }
+// اعداد همیشه انگلیسی نمایش داده می‌شوند (محتوای برنامه انگلیسی است)
 export function num(n) {
-  if (lang === 'fa') return String(n).replace(/\d/g, (d) => FA_DIGITS[d]);
   return String(n);
 }
 
@@ -70,6 +68,12 @@ const DICT = {
   dcDuration: { en: 'Duration', fa: 'مدت' },
   dcSpeakQuestion: { en: 'Hear the question', fa: 'شنیدن سؤال' },
   discussionUnavailable: { en: 'Discussion content is not installed in this build.', fa: 'محتوای گفتگو در این نسخه نصب نشده است.' },
+  dcLesson: { en: 'Lesson', fa: 'آموزش' },
+  dcModelConversation: { en: 'Model conversation', fa: 'مکالمهٔ نمونه' },
+  dcPlayAll: { en: 'Play all', fa: 'پخش همه' },
+  dcStop: { en: 'Stop', fa: 'توقف' },
+  dcGoToPractice: { en: 'Go to practice', fa: 'رفتن به تمرین' },
+  dcBackToLesson: { en: 'Back to lesson', fa: 'بازگشت به آموزش' },
 
   // ---------- common ----------
   add: { en: 'Add', fa: 'افزودن' },
