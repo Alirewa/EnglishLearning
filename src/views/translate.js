@@ -24,7 +24,9 @@ function draw() {
       </div>
       <div class="field">
         <label>${t('inputText')}</label>
-        <textarea id="t-in" placeholder="${t('inputPlaceholder')}"></textarea>
+        <textarea id="t-in" dir="${dir === 'fa|en' ? 'rtl' : 'ltr'}" placeholder="${t(
+    'inputPlaceholder'
+  )}"></textarea>
       </div>
       <div class="btn-row">
         <button class="btn primary" id="t-go">${icon('globe', 18)} ${t('translateBtn')}</button>

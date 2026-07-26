@@ -80,7 +80,7 @@ function draw() {
         return `
         <label class="task-check ${checked ? 'done' : ''}" data-id="${tk.id}">
           <input type="checkbox" ${checked ? 'checked' : ''} />
-          <span class="task-label">${esc(tk.label)}</span>
+          <span class="task-label" dir="auto">${esc(tk.label)}</span>
         </label>`;
       })
       .join('');
@@ -110,7 +110,9 @@ function draw() {
     const rel = daysLeft <= 0 ? t('today') : daysLeft === 1 ? t('tomorrow') : t('daysLater', { n: num(daysLeft) });
     cl.innerHTML = `
       <div class="stat-num" style="font-size:21px">${weekdayLabel(nc.c.weekday)} — ${esc(nc.c.time)}</div>
-      <div class="muted">${rel}${nc.c.note ? ' • ' + esc(nc.c.note) : ''}</div>`;
+      <div class="muted">${rel}${
+      nc.c.note ? ' • <span dir="auto">' + esc(nc.c.note) + '</span>' : ''
+    }</div>`;
   }
 
   container.querySelector('#go-review').addEventListener('click', () => navigate('vocabulary'));

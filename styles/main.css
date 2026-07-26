@@ -623,6 +623,22 @@ label {
   border-color: var(--primary);
   transform: translateY(-2px);
 }
+.gr-index {
+  position: absolute;
+  top: 12px;
+  inset-inline-end: 14px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+}
 .gr-card .gr-en {
   font-weight: 700;
   font-size: 16px;
@@ -693,6 +709,20 @@ label {
   margin-bottom: 8px;
   text-transform: uppercase;
   letter-spacing: 0.4px;
+}
+.sec-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  flex: none;
+  text-transform: none;
 }
 .gr-def {
   font-size: 16px;
@@ -1099,6 +1129,12 @@ label {
 .ltr {
   direction: ltr;
   text-align: start;
+}
+/* متن فارسی همیشه راست‌چین، صرف‌نظر از جهت کل صفحه (که ممکن است حالت انگلیسی باشد) */
+.rtl-text {
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: isolate;
 }
 .mt {
   margin-top: 16px;

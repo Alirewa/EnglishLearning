@@ -44,7 +44,7 @@ export function render(el) {
       </div>
       <div class="chat-log" id="log"></div>
       <div class="chat-input-row">
-        <textarea id="chat-in" placeholder="${t('chatPlaceholder')}"></textarea>
+        <textarea id="chat-in" dir="auto" placeholder="${t('chatPlaceholder')}"></textarea>
         <button class="btn primary" id="send">${icon('send', 18)} ${t('send')}</button>
       </div>
     </div>`;
@@ -96,7 +96,9 @@ function drawLog() {
     return;
   }
   log.innerHTML = hist
-    .map((m) => `<div class="msg ${m.role === 'user' ? 'user' : 'bot'}">${esc(m.content)}</div>`)
+    .map(
+      (m) => `<div class="msg ${m.role === 'user' ? 'user' : 'bot'}" dir="auto">${esc(m.content)}</div>`
+    )
     .join('');
   log.scrollTop = log.scrollHeight;
 }

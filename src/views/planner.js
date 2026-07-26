@@ -45,7 +45,7 @@ function draw() {
         </div>
         <div class="row">
           <div><label>${t('time')}</label><input type="time" id="cls-time" value="18:00" /></div>
-          <div><label>${t('note')}</label><input type="text" id="cls-note" placeholder="${t(
+          <div><label>${t('note')}</label><input type="text" id="cls-note" dir="auto" placeholder="${t(
     'classNotePlaceholder'
   )}" /></div>
         </div>
@@ -81,7 +81,7 @@ function draw() {
         return `
         <label class="task-check ${checked ? 'done' : ''}" data-id="${tk.id}">
           <input type="checkbox" ${checked ? 'checked' : ''} />
-          <span class="task-label">${esc(tk.label)}</span>
+          <span class="task-label" dir="auto">${esc(tk.label)}</span>
           <button class="btn sm ghost icon-only" data-del="${tk.id}">${icon('trash', 15)}</button>
         </label>`;
       })
@@ -143,7 +143,7 @@ function draw() {
         <div class="list-item">
           <div class="li-main">
             <div class="li-en" style="font-weight:700">${weekdayLabel(c.weekday)} — ${esc(c.time)}</div>
-            ${c.note ? `<div class="li-fa">${esc(c.note)}</div>` : ''}
+            ${c.note ? `<div class="li-fa" dir="auto">${esc(c.note)}</div>` : ''}
           </div>
           <div class="li-actions">
             <button class="btn sm ghost" data-notes="${c.id}">${icon('grammar', 15)} ${t('takeNotes')}${
@@ -209,7 +209,7 @@ function renderClassNotes() {
           <label>${t('sessionDate')}</label>
           <input type="date" id="sn-date" value="${selectedDate}" />
         </div>
-        <textarea id="sn-text" style="min-height:220px" placeholder="${t('sessionPlaceholder')}">${esc(
+        <textarea id="sn-text" dir="auto" style="min-height:220px" placeholder="${t('sessionPlaceholder')}">${esc(
     notes[selectedDate] || ''
   )}</textarea>
         <div class="btn-row mt">
@@ -287,7 +287,7 @@ function renderClassNotes() {
         }</span>
             <button class="btn sm ghost icon-only" data-del="${d}">${icon('trash', 15)}</button>
           </div>
-          <div class="sn-text">${esc(preview)}</div>
+          <div class="sn-text" dir="auto">${esc(preview)}</div>
         </div>`;
       })
       .join('');

@@ -1,8 +1,9 @@
-import { touchActivity } from '../data/store.js';
+import { getDB, save, uid, touchActivity } from '../data/store.js';
 import { toast, esc, bindDraft } from '../util.js';
 import { t, num } from '../i18n.js';
 import { icon } from '../icons.js';
 import { speak } from '../services/tts.js';
+import { newCardState } from '../services/srs.js';
 import { refreshStreakChip } from '../app.js';
 
 let container = null;
@@ -65,10 +66,11 @@ function renderList() {
   const grid = container.querySelector('#dc-grid');
   grid.innerHTML = data.topics
     .map(
-      (tp) => `
+      (tp, i) => `
       <div class="gr-card" data-id="${tp.id}">
+        <span class="gr-index">${num(i + 1)}</span>
         <div class="gr-en">${esc(tp.title)}</div>
-        <div class="gr-fa">${esc(tp.fa || '')}</div>
+        <div class="gr-fa rtl-text">${esc(tp.fa || '')}</div>
         <span class="level-badge basic">${esc(tp.level || 'B1')} · ${num(tp.prompts.length)} ${t(
         'quiz'
       )}</span>
@@ -93,19 +95,21 @@ function renderLesson() {
   stopTimer();
   playingAll = false;
 
+  const idx = data.topics.findIndex((x) => x.id === topic.id);
+
   container.innerHTML = `
     <div class="section-head">
-      <h2>${icon('chat', 18)} ${esc(topic.title)} <span class="muted ltr" style="font-size:14px">${esc(
+      <h2>${icon('chat', 18)} ${num(idx + 1)}. ${esc(topic.title)} <span class="muted rtl-text" style="font-size:14px">${esc(
     topic.fa || ''
   )}</span></h2>
       <button class="btn ghost" id="back">${icon('arrowLeft', 16)} ${t('back')}</button>
     </div>
 
     <div class="dc-lesson">
-      ${topic.intro ? `<div class="dc-intro">${esc(topic.intro)}</div>` : ''}
+      ${topic.intro ? `<div class="dc-intro rtl-text">${esc(topic.intro)}</div>` : ''}
 
       <div class="gr-block">
-        <div class="gr-h">${icon('chat', 15)} ${t('dcModelConversation')}</div>
+        <div class="gr-h"><span class="sec-num">${num(1)}</span> ${icon('chat', 15)} ${t('dcModelConversation')}</div>
         <div class="btn-row" style="margin-bottom:12px">
           <button class="btn sm ghost" id="play-all">${icon('play', 15)} ${t('dcPlayAll')}</button>
         </div>
@@ -123,15 +127,18 @@ function renderLesson() {
       </div>
 
       <div class="gr-block">
-        <div class="gr-h">${icon('languages', 15)} ${t('dcWordBank')}</div>
+        <div class="gr-h"><span class="sec-num">${num(2)}</span> ${icon('languages', 15)} ${t('dcWordBank')}</div>
+        <div class="btn-row" style="margin-bottom:12px">
+          <button class="btn sm accent" id="add-vocab">${icon('plus', 15)} ${t('dcAddWordsToVocab')}</button>
+        </div>
         <div class="dc-vocab-grid">
           ${(topic.words || [])
             .map(
-              (w) => `
+              (w, i) => `
             <div class="dc-vocab-card" data-w="${esc(w.en)}">
-              <div class="dv-en">${esc(w.en)}</div>
+              <div class="dv-en">${num(i + 1)}. ${esc(w.en)}</div>
               ${w.ph ? `<div class="dv-ph">${esc(w.ph)}</div>` : ''}
-              <div class="dv-fa">${esc(w.fa)}</div>
+              <div class="dv-fa rtl-text">${esc(w.fa)}</div>
             </div>`
             )
             .join('')}
@@ -154,6 +161,32 @@ function renderLesson() {
   container.querySelectorAll('.dc-vocab-card').forEach((el2) =>
     el2.addEventListener('click', () => speak(el2.dataset.w))
   );
+
+  container.querySelector('#add-vocab').addEventListener('click', () => {
+    const db = getDB();
+    const existing = new Set(db.words.map((w) => w.en.toLowerCase()));
+    let added = 0;
+    (topic.words || []).forEach((w) => {
+      if (existing.has(w.en.toLowerCase())) return;
+      db.words.unshift({
+        id: uid(),
+        en: w.en,
+        fa: w.fa,
+        example: '',
+        tags: topic.title,
+        created: Date.now(),
+        srs: newCardState()
+      });
+      existing.add(w.en.toLowerCase());
+      added += 1;
+    });
+    if (added > 0) {
+      save();
+      toast(t('dcWordsAdded', { n: num(added) }), 'ok');
+    } else {
+      toast(t('dcWordsAlreadyAdded'), 'ok');
+    }
+  });
 
   const playBtn = container.querySelector('#play-all');
   playBtn.addEventListener('click', () => {
@@ -236,7 +269,7 @@ function renderPractice() {
               (w) => `
             <span class="dc-chip" data-w="${esc(w)}">
               <span class="dc-chip-en">${esc(w)}</span>
-              <span class="dc-chip-fa">${esc(wordMeaning(w))}</span>
+              <span class="dc-chip-fa rtl-text">${esc(wordMeaning(w))}</span>
             </span>`
             )
             .join('')}

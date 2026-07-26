@@ -1,6 +1,6 @@
 import { getDB, save } from '../data/store.js';
 import { toast, esc } from '../util.js';
-import { t } from '../i18n.js';
+import { t, num } from '../i18n.js';
 import { icon } from '../icons.js';
 import { speak } from '../services/tts.js';
 
@@ -45,10 +45,11 @@ function renderList() {
   const grid = container.querySelector('#gr-grid');
   grid.innerHTML = topics
     .map(
-      (tp) => `
+      (tp, i) => `
       <div class="gr-card" data-id="${tp.id}">
+        <span class="gr-index">${num(i + 1)}</span>
         <div class="gr-en">${esc(tp.en)}</div>
-        <div class="gr-fa">${esc(tp.fa || '')}</div>
+        <div class="gr-fa rtl-text">${esc(tp.fa || '')}</div>
         <span class="level-badge ${levelClass(tp.level)}">${levelLabel(tp.level)}</span>
       </div>`
     )
@@ -71,6 +72,7 @@ function noteMeta(type) {
 function renderDetail(id) {
   const tp = topics.find((x) => x.id === id);
   if (!tp) return renderList();
+  const idx = topics.findIndex((x) => x.id === id);
 
   const db = getDB();
   let personal = db.grammar.find((g) => g.id === id);
@@ -85,50 +87,50 @@ function renderDetail(id) {
 
       <div class="gr-hero">
         <div>
-          <div class="gr-title-en">${esc(tp.en)}</div>
-          <div class="gr-title-fa">${esc(tp.fa || '')}</div>
+          <div class="gr-title-en">${num(idx + 1)}. ${esc(tp.en)}</div>
+          <div class="gr-title-fa rtl-text">${esc(tp.fa || '')}</div>
         </div>
         <span class="level-badge ${levelClass(tp.level)}">${levelLabel(tp.level)}</span>
       </div>
 
       <div class="gr-block">
-        <div class="gr-h">${icon('book', 15)} ${t('gDefinition')}</div>
+        <div class="gr-h"><span class="sec-num">${num(1)}</span> ${icon('book', 15)} ${t('gDefinition')}</div>
         <div class="gr-def">
-          ${esc(tp.def.fa || '')}
+          <div class="rtl-text">${esc(tp.def.fa || '')}</div>
           ${tp.def.en ? `<div class="gr-def-en">${esc(tp.def.en)}</div>` : ''}
         </div>
       </div>
 
       <div class="gr-block">
-        <div class="gr-h">${icon('grammar', 15)} ${t('gFormula')}</div>
+        <div class="gr-h"><span class="sec-num">${num(2)}</span> ${icon('grammar', 15)} ${t('gFormula')}</div>
         <div class="formula-box">
           ${(tp.formula || []).map((f) => `<div class="f-line">${esc(f)}</div>`).join('')}
         </div>
       </div>
 
       <div class="gr-block">
-        <div class="gr-h">${icon('sparkles', 15)} ${t('gKeyNotes')}</div>
+        <div class="gr-h"><span class="sec-num">${num(3)}</span> ${icon('sparkles', 15)} ${t('gKeyNotes')}</div>
         ${(tp.notes || [])
           .map((n) => {
             const m = noteMeta(n.type);
             return `<div class="callout ${m.cls}">
               <span class="c-ico">${icon(m.ico, 18)}</span>
-              <div><span class="c-label">${m.label}</span>${esc(n.text)}</div>
+              <div class="rtl-text"><span class="c-label">${m.label}</span>${esc(n.text)}</div>
             </div>`;
           })
           .join('')}
       </div>
 
       <div class="gr-block">
-        <div class="gr-h">${icon('languages', 15)} ${t('gExamples')}</div>
+        <div class="gr-h"><span class="sec-num">${num(4)}</span> ${icon('languages', 15)} ${t('gExamples')}</div>
         <div id="ex-list">
           ${(tp.examples || [])
             .map(
               (ex, i) => `
             <div class="ex-row">
               <div class="li-main">
-                <div class="ex-en">${esc(ex.en)}</div>
-                ${ex.fa ? `<div class="ex-fa">${esc(ex.fa)}</div>` : ''}
+                <div class="ex-en">${num(i + 1)}. ${esc(ex.en)}</div>
+                ${ex.fa ? `<div class="ex-fa rtl-text">${esc(ex.fa)}</div>` : ''}
               </div>
               <button class="btn sm ghost icon-only" data-say="${i}">${icon('volume', 16)}</button>
             </div>`
@@ -138,13 +140,15 @@ function renderDetail(id) {
       </div>
 
       <div class="gr-block">
-        <div class="gr-h">${icon('check', 15)} ${t('gSummary')}</div>
-        <div class="gr-summary">${esc(tp.summary || '')}</div>
+        <div class="gr-h"><span class="sec-num">${num(5)}</span> ${icon('check', 15)} ${t('gSummary')}</div>
+        <div class="gr-summary rtl-text">${esc(tp.summary || '')}</div>
       </div>
 
       <div class="gr-block">
-        <div class="gr-h">${icon('grammar', 15)} ${t('gPersonalNote')}</div>
-        <textarea id="gr-note" placeholder="${t('gPersonalPlaceholder')}">${esc(personal.note || '')}</textarea>
+        <div class="gr-h"><span class="sec-num">${num(6)}</span> ${icon('grammar', 15)} ${t('gPersonalNote')}</div>
+        <textarea id="gr-note" dir="auto" placeholder="${t('gPersonalPlaceholder')}">${esc(
+    personal.note || ''
+  )}</textarea>
         <div class="btn-row mt"><button class="btn primary sm" id="save-note">${t('save')}</button></div>
       </div>
     </div>`;

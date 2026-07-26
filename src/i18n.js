@@ -74,6 +74,9 @@ const DICT = {
   dcStop: { en: 'Stop', fa: 'توقف' },
   dcGoToPractice: { en: 'Go to practice', fa: 'رفتن به تمرین' },
   dcBackToLesson: { en: 'Back to lesson', fa: 'بازگشت به آموزش' },
+  dcAddWordsToVocab: { en: 'Add these words to Vocabulary', fa: 'افزودن این واژگان به واژگان من' },
+  dcWordsAdded: { en: '{n} words added to Vocabulary', fa: '{n} واژه به واژگان من اضافه شد' },
+  dcWordsAlreadyAdded: { en: 'These words are already in your Vocabulary', fa: 'این واژگان قبلاً به واژگان من اضافه شده‌اند' },
 
   // ---------- common ----------
   add: { en: 'Add', fa: 'افزودن' },

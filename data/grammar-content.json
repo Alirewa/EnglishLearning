@@ -322,30 +322,112 @@
     "summary": "قبل از فعل اصلی، بعد از to be. never منفیِ آماده است و don't نمی‌خواهد."
   },
   {
-    "id": "conditionals",
-    "en": "Conditionals (Type 1, 2, 3)",
-    "fa": "جملات شرطی (نوع ۱، ۲، ۳)",
-    "level": "Advanced",
+    "id": "conditional-zero",
+    "en": "Zero Conditional",
+    "fa": "شرطی نوع صفر (حقایق کلی)",
+    "level": "Basic",
     "def": {
-      "en": "Conditionals describe the result of a condition: real (Type 1), unreal present (Type 2), or unreal past (Type 3).",
-      "fa": "جملات شرطی نتیجهٔ یک شرط را بیان می‌کنند: واقعی (نوع ۱)، غیرواقعیِ حال (نوع ۲) و غیرواقعیِ گذشته (نوع ۳)."
+      "en": "The zero conditional describes general truths, facts, and things that are always true — the result always happens when the condition happens, with no exception.",
+      "fa": "شرطی نوع صفر برای بیان حقایق کلی، واقعیت‌های علمی و نتیجه‌هایی به کار می‌رود که هر بار شرط برقرار شود، همیشه و بدون استثنا اتفاق می‌افتند."
     },
     "formula": [
-      "نوع ۱ (واقعی):  If + present, will + verb",
-      "نوع ۲ (خیالیِ حال):  If + past, would + verb",
-      "نوع ۳ (خیالیِ گذشته):  If + past perfect, would have + p.p."
+      "If/When + present simple ,  present simple",
+      "If you heat ice, it melts.",
+      "می‌توان if را با when جایگزین کرد بدون تغییر معنا (چون همیشه درست است)"
     ],
     "notes": [
-      { "type": "key", "text": "در نوع ۲، برای همه ضمیرها «were» به کار می‌رود: «If I were you…»." },
-      { "type": "warn", "text": "بعد از if در بند شرط از will استفاده نکن: «If it rains» نه «If it will rain»." },
-      { "type": "tip", "text": "نوع ۳ برای حسرت و پشیمانی از گذشته عالی است." }
+      { "type": "key", "text": "هر دو بند جمله فعل حال ساده دارند؛ هیچ‌کدام will نمی‌گیرند." },
+      { "type": "warn", "text": "برای بیان یک حقیقت همیشگی از will استفاده نکن: «If you heat ice, it will melt» اشتباه رایج است؛ باید «it melts» باشد." },
+      { "type": "tip", "text": "چون نتیجه همیشه درست است، اغلب می‌توان if را با when عوض کرد: «When the sun sets, it gets dark.»" }
     ],
     "examples": [
-      { "en": "If it rains, we will stay home.", "fa": "اگر باران بیاید، خانه می‌مانیم." },
-      { "en": "If I were rich, I would travel the world.", "fa": "اگر ثروتمند بودم، دور دنیا سفر می‌کردم." },
-      { "en": "If she had studied, she would have passed.", "fa": "اگر درس خوانده بود، قبول می‌شد." }
+      { "en": "If you heat ice, it melts.", "fa": "اگر یخ را گرم کنی، آب می‌شود." },
+      { "en": "Water boils if you heat it to 100°C.", "fa": "اگر آب را تا ۱۰۰ درجه گرم کنی، می‌جوشد." },
+      { "en": "When the sun sets, it gets dark.", "fa": "وقتی خورشید غروب می‌کند، هوا تاریک می‌شود." },
+      { "en": "If I drink coffee at night, I can't sleep.", "fa": "اگر شب قهوه بخورم، نمی‌توانم بخوابم." }
     ],
-    "summary": "نوع ۱ واقعی (present/will)، نوع ۲ خیالیِ حال (past/would)، نوع ۳ خیالیِ گذشته (past perfect/would have)."
+    "summary": "If/When + حال ساده، حال ساده — برای حقایق و نتایجی که همیشه درست‌اند. هرگز will نمی‌گیرد."
+  },
+  {
+    "id": "conditional-first",
+    "en": "First Conditional",
+    "fa": "شرطی نوع اول (آیندهٔ محتمل)",
+    "level": "Intermediate",
+    "def": {
+      "en": "The first conditional talks about a realistic, possible situation in the future and its likely result.",
+      "fa": "شرطی نوع اول دربارهٔ یک موقعیت واقع‌بینانه و ممکن در آینده و نتیجهٔ محتمل آن صحبت می‌کند."
+    },
+    "formula": [
+      "If + present simple ,  will + verb",
+      "می‌توان به‌جای will از can / may / should هم استفاده کرد",
+      "unless + present simple  =  if…not (اگر … نه)"
+    ],
+    "notes": [
+      { "type": "key", "text": "بند if هرگز will نمی‌گیرد، حتی اگر دربارهٔ آینده باشد؛ فقط بند نتیجه will دارد." },
+      { "type": "warn", "text": "«If it will rain, we will stay home» غلط است؛ درست: «If it rains, we will stay home.»" },
+      { "type": "tip", "text": "unless یعنی «اگر…نشود»: «Unless you hurry, you'll be late» = «If you don't hurry, you'll be late.»" }
+    ],
+    "examples": [
+      { "en": "If it rains tomorrow, we will stay home.", "fa": "اگر فردا باران بیاید، خانه می‌مانیم." },
+      { "en": "If you study hard, you will pass the exam.", "fa": "اگر سخت درس بخوانی، در امتحان قبول می‌شوی." },
+      { "en": "Unless you apologize, she won't forgive you.", "fa": "اگر عذرخواهی نکنی، او تو را نمی‌بخشد." },
+      { "en": "If I have time, I might visit you this weekend.", "fa": "اگر وقت داشته باشم، شاید این آخر هفته به دیدنت بیایم." }
+    ],
+    "summary": "If + حال ساده، will + فعل — برای شرط و نتیجهٔ واقعی و محتمل در آینده. بند if هرگز will نمی‌گیرد."
+  },
+  {
+    "id": "conditional-second",
+    "en": "Second Conditional",
+    "fa": "شرطی نوع دوم (فرضیِ غیرواقعیِ حال)",
+    "level": "Advanced",
+    "def": {
+      "en": "The second conditional describes an imaginary or unlikely situation in the present or future, and its imagined result — contrary to current reality.",
+      "fa": "شرطی نوع دوم موقعیتی خیالی یا بعید در زمان حال یا آینده را توصیف می‌کند و نتیجهٔ فرضیِ آن را بیان می‌کند — چیزی که در واقعیت الان درست نیست."
+    },
+    "formula": [
+      "If + past simple ,  would + verb",
+      "برای فعل be در همهٔ ضمایر «were» به کار می‌رود:  If I were …",
+      "به‌جای would می‌توان could (توانایی) یا might (احتمال) آورد"
+    ],
+    "notes": [
+      { "type": "key", "text": "با اینکه فعل بند شرط گذشته است، معنا مربوط به حال یا آینده است، نه گذشتهٔ واقعی." },
+      { "type": "warn", "text": "در نگارش رسمی به‌جای «If I was» از «If I were» استفاده کن؛ در محاوره was هم رایج است اما were صحیح‌تر است." },
+      { "type": "tip", "text": "«If I were you, I would…» رایج‌ترین ساختار برای دادن نصیحت به فارسی‌زبانان است." }
+    ],
+    "examples": [
+      { "en": "If I had a million dollars, I would travel the world.", "fa": "اگر یک میلیون دلار داشتم، دور دنیا سفر می‌کردم." },
+      { "en": "If she studied harder, she would get better grades.", "fa": "اگر او سخت‌تر درس می‌خواند، نمره‌های بهتری می‌گرفت." },
+      { "en": "If I were you, I would apologize.", "fa": "اگر جای تو بودم، عذرخواهی می‌کردم." },
+      { "en": "What would you do if you won the lottery?", "fa": "اگر در قرعه‌کشی برنده می‌شدی، چه کار می‌کردی؟" }
+    ],
+    "summary": "If + گذشتهٔ ساده، would + فعل — برای موقعیت خیالی/بعیدِ حال یا آینده. برای be همیشه were."
+  },
+  {
+    "id": "conditional-third",
+    "en": "Third Conditional",
+    "fa": "شرطی نوع سوم (فرضیِ غیرواقعیِ گذشته)",
+    "level": "Advanced",
+    "def": {
+      "en": "The third conditional talks about an imaginary situation in the past that did not actually happen, and its imagined (also unreal) result — often used for regret or criticism.",
+      "fa": "شرطی نوع سوم دربارهٔ موقعیتی خیالی در گذشته صحبت می‌کند که در واقعیت اتفاق نیفتاد، و نتیجهٔ فرضیِ آن را بیان می‌کند — اغلب برای بیان حسرت یا انتقاد از گذشته."
+    },
+    "formula": [
+      "If + past perfect ,  would have + past participle",
+      "به‌جای would have می‌توان could have (توانستن) یا might have (احتمال) آورد",
+      "هر دو بند به گذشته اشاره دارند و هیچ‌کدام قابل تغییر نیستند"
+    ],
+    "notes": [
+      { "type": "key", "text": "هر دو رویداد در گذشته‌اند و دیگر قابل تغییر نیستند؛ این زمان معمولاً برای حسرت یا «کاش» به کار می‌رود." },
+      { "type": "warn", "text": "بند نتیجه را با نوع دوم قاطی نکن: «If I had known, I would know» غلط است؛ باید «I would have known» باشد." },
+      { "type": "tip", "text": "ساختار کلاسیک بیان پشیمانی: «If I had studied, I would have passed.»" }
+    ],
+    "examples": [
+      { "en": "If she had left earlier, she would have caught the train.", "fa": "اگر زودتر رفته بود، به قطار می‌رسید." },
+      { "en": "If I had known you were coming, I would have cooked more.", "fa": "اگر می‌دانستم می‌آیی، غذای بیشتری می‌پختم." },
+      { "en": "If they had listened to the warning, they might have avoided the accident.", "fa": "اگر به هشدار گوش داده بودند، شاید از تصادف جلوگیری می‌کردند." },
+      { "en": "I wouldn't have been late if the bus had arrived on time.", "fa": "اگر اتوبوس سر وقت رسیده بود، دیر نمی‌کردم." }
+    ],
+    "summary": "If + گذشتهٔ کامل، would have + قسمت سوم فعل — برای موقعیت فرضیِ گذشته که دیگر قابل تغییر نیست؛ اغلب برای حسرت."
   },
   {
     "id": "comparatives-superlatives",

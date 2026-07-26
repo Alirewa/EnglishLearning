@@ -91,7 +91,7 @@ function drawQuestion() {
       <span class="muted">${t('questionXofY', { a: num(quiz.idx + 1), b: num(quiz.questions.length) })}</span>
     </div>
     <div class="card">
-      <div class="quiz-q ${q.type === 'mc' && q.askEn ? 'ltr' : ''}">${esc(q.prompt)}</div>
+      <div class="quiz-q ${q.type === 'mc' && q.askEn ? 'ltr' : 'rtl-text'}">${esc(q.prompt)}</div>
       <div style="margin-bottom:10px">${speakBtn}</div>
       <div id="q-body"></div>
     </div>`;
@@ -99,7 +99,10 @@ function drawQuestion() {
   const body = container.querySelector('#q-body');
   if (q.type === 'mc') {
     body.innerHTML = q.options
-      .map((o, i) => `<button class="quiz-opt ${!q.askEn ? 'ltr' : ''}" data-i="${i}">${esc(o)}</button>`)
+      .map(
+        (o, i) =>
+          `<button class="quiz-opt ${!q.askEn ? 'ltr' : 'rtl-text'}" data-i="${i}">${esc(o)}</button>`
+      )
       .join('');
     body.querySelectorAll('.quiz-opt').forEach((btn) => {
       btn.addEventListener('click', () => {

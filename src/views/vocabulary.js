@@ -38,7 +38,7 @@ function renderList() {
         </div>
         <div>
           <label>${t('persianMeaning')}</label>
-          <input type="text" id="w-fa" placeholder="…" />
+          <input type="text" id="w-fa" dir="auto" placeholder="…" />
         </div>
       </div>
       <div class="field">
@@ -47,7 +47,7 @@ function renderList() {
       </div>
       <div class="field">
         <label>${t('tagOptional')}</label>
-        <input type="text" id="w-tag" placeholder="${t('tagPlaceholder')}" />
+        <input type="text" id="w-tag" dir="auto" placeholder="${t('tagPlaceholder')}" />
       </div>
       <div class="btn-row">
         <button class="btn primary" id="w-add">${icon('plus', 18)} ${t('add')}</button>
@@ -166,7 +166,7 @@ function drawList(q) {
           <div class="li-en">${esc(w.en)}${
         isLearned(w.srs) ? ` <span class="tag learned">${t('learnedTag')}</span>` : ''
       }${w.tags ? `<span class="tag">${esc(w.tags)}</span>` : ''}</div>
-          <div class="li-fa">${esc(w.fa || '—')}</div>
+          <div class="li-fa rtl-text">${esc(w.fa || '—')}</div>
           ${w.example ? `<div class="li-fa ltr">${esc(w.example)}</div>` : ''}
         </div>
         <div class="li-actions">
