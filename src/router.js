@@ -21,7 +21,7 @@ export const ROUTES = [
   { id: 'settings', icon: 'settings', render: settings }
 ];
 
-let current = 'dashboard';
+let current = 'vocabulary';
 
 export function getRoute(id) {
   return ROUTES.find((r) => r.id === id);

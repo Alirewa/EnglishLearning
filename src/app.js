@@ -100,7 +100,7 @@ async function init() {
   buildNav();
   buildTopbar();
   buildFooter();
-  navigate('dashboard');
+  navigate('vocabulary');
 }
 
 init();

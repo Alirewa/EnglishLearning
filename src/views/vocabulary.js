@@ -62,7 +62,7 @@ function renderList() {
     <div class="field" style="max-width:340px">
       <input type="text" id="w-search" placeholder="${t('searchWords')}" />
     </div>
-    <div class="list" id="w-list"></div>`;
+    <div class="word-grid" id="w-list"></div>`;
 
   const enI = container.querySelector('#w-en');
   const faI = container.querySelector('#w-fa');
@@ -161,29 +161,28 @@ function drawList(q) {
   listEl.innerHTML = words
     .map(
       (w) => `
-      <div class="list-item" data-id="${w.id}">
-        <div class="li-main">
-          <div class="li-en">${esc(w.en)}${
-        isLearned(w.srs) ? ` <span class="tag learned">${t('learnedTag')}</span>` : ''
-      }${w.tags ? `<span class="tag">${esc(w.tags)}</span>` : ''}</div>
-          <div class="li-fa rtl-text">${esc(w.fa || '—')}</div>
-          ${w.example ? `<div class="li-fa ltr">${esc(w.example)}</div>` : ''}
-        </div>
-        <div class="li-actions">
-          <button class="btn sm ghost icon-only" data-act="speak">${icon('volume', 16)}</button>
-          <button class="btn sm ghost icon-only" data-act="del">${icon('trash', 16)}</button>
+      <div class="word-card" data-id="${w.id}" title="${t('pronounce')}">
+        <button class="wc-del" data-act="del" title="${t('delete')}">${icon('trash', 15)}</button>
+        <div class="wc-en">${esc(w.en)}</div>
+        <div class="wc-fa rtl-text">${esc(w.fa || '—')}</div>
+        ${w.example ? `<div class="wc-example">${esc(w.example)}</div>` : ''}
+        <div class="wc-tags">
+          ${isLearned(w.srs) ? `<span class="tag learned">${t('learnedTag')}</span>` : ''}
+          ${w.tags ? `<span class="tag">${esc(w.tags)}</span>` : ''}
         </div>
       </div>`
     )
     .join('');
 
-  listEl.querySelectorAll('.list-item').forEach((item) => {
+  listEl.querySelectorAll('.word-card').forEach((item) => {
     const id = item.dataset.id;
-    item.querySelector('[data-act="speak"]').addEventListener('click', () => {
+    item.addEventListener('click', (e) => {
+      if (e.target.closest('[data-act="del"]')) return;
       const w = db.words.find((x) => x.id === id);
       if (w) speak(w.en);
     });
-    item.querySelector('[data-act="del"]').addEventListener('click', () => {
+    item.querySelector('[data-act="del"]').addEventListener('click', (e) => {
+      e.stopPropagation();
       db.words = db.words.filter((x) => x.id !== id);
       save();
       drawList(q);
